@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FinancialOrganizerDataBaseClasses/FinancialOrganizerDataBaseClasses.csproj" />
+  <Project Path="FinancialOrganizerWpf/FinancialOrganizerWpf.csproj" />
+</Solution>
