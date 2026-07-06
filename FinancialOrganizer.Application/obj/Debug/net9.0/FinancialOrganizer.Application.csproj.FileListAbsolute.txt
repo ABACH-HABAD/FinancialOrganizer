@@ -15,3 +15,4 @@ C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Deb
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\refint\FinancialOrganizer.Application.dll
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\FinancialOrganizer.Application.pdb
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\ref\FinancialOrganizer.Application.dll
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\FinancialOrganizer.Application.sourcelink.json

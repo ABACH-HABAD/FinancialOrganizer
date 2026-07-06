@@ -74,6 +74,10 @@ public class PaymentTypeService(IValidator<PaymentTypeModel> validator, IPayment
             await _paymentTypeRepository.UpdatePaymentTypeAsync(paymentType, cancellationToken);
             return ServiceResult.Success();
         }
+        catch (InvalidOperationException)
+        {
+            return ServiceResult.Failure("Неудалось обновить данные");
+        }
         catch (Exception ex)
         {
             return ServiceResult.Failure(ex.Message);

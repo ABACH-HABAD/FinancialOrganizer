@@ -74,6 +74,10 @@ public class ProductCategoryService(IValidator<ProductCategoryModel> validator, 
             return ServiceResult.Success();
 
         }
+        catch (InvalidOperationException)
+        {
+            return ServiceResult.Failure("Неудалось обновить данные");
+        }
         catch (Exception ex)
         {
             return ServiceResult.Failure(ex.Message);

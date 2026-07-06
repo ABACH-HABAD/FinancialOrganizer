@@ -72,6 +72,10 @@ public class ConsumptionTypeService(IValidator<ConsumptionTypeModel> validator, 
             await _consumptionTypeRepository.UpdateConsumptionTypeAsync(consumptionTypeModel, cancellationToken);
             return ServiceResult.Success();
         }
+        catch (InvalidOperationException)
+        {
+            return ServiceResult.Failure("Неудалось обновить данные");
+        }
         catch (Exception ex)
         {
             return ServiceResult.Failure(ex.Message);
@@ -94,8 +98,9 @@ public class ConsumptionTypeService(IValidator<ConsumptionTypeModel> validator, 
             return ServiceResult.Failure(ex.Message);
         }
     }
-    public Task<ServiceResult> DeleteAsync(ConsumptionTypeModel data, CancellationToken cancellationToken = default)
+
+    public async Task<ServiceResult> DeleteAsync(ConsumptionTypeModel data, CancellationToken cancellationToken = default)
     {
-        throw new NotImplementedException();
+        return await DeleteAsync(data.Id, cancellationToken);
     }
 }

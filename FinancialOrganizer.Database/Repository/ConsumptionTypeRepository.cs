@@ -51,9 +51,9 @@ public class ConsumptionTypeRepository(ApplicationContext applicationContext) : 
 
     public async Task UpdateConsumptionTypeAsync(ConsumptionTypeModel consumptionType, CancellationToken cancellationToken = default)
     {
-        await _applicationContext.ConsumptionTypes
-        .Where(type => type.Id == consumptionType.Id)
-        .ExecuteUpdateAsync(consumption => consumption.SetProperty(type => type.Name, consumptionType.Name), cancellationToken);
+        ConsumptionTypeEntity consumptionTypeEntity = await _applicationContext.ConsumptionTypes.FirstAsync(type => type.Id == consumptionType.Id, cancellationToken);
+
+        consumptionTypeEntity.Name = consumptionType.Name;
 
         await _applicationContext.SaveChangesAsync(cancellationToken);
     }

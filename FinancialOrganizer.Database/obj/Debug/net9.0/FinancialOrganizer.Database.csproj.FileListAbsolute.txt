@@ -13,3 +13,4 @@ C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\refint\FinancialOrganizer.Database.dll
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\FinancialOrganizer.Database.pdb
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\ref\FinancialOrganizer.Database.dll
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\FinancialOrganizer.Database.sourcelink.json

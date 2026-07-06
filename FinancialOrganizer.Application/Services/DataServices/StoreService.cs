@@ -110,6 +110,10 @@ public class StoreService(IValidator<StoreModel> validator, IStoreRepository sto
             return ServiceResult.Success();
 
         }
+        catch (InvalidOperationException)
+        {
+            return ServiceResult.Failure("Неудалось обновить данные");
+        }
         catch (Exception ex)
         {
             return ServiceResult.Failure(ex.Message);

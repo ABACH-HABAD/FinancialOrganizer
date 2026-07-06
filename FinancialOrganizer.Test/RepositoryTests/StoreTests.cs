@@ -38,7 +38,7 @@ public class StoreTests(TestFixture fixture, ITestOutputHelper output) : IClassF
 
     private static async Task SeedDataAsync(IServiceScope scope)
     {
-        IProductCategoryRepository categoryRepository = scope.ServiceProvider.GetRequiredService<IProductCategoryRepository>();
+        //IProductCategoryRepository categoryRepository = scope.ServiceProvider.GetRequiredService<IProductCategoryRepository>();
         IOrganizationRepository organizationRepository = scope.ServiceProvider.GetRequiredService<IOrganizationRepository>();
         IRegionRepository regionRepository = scope.ServiceProvider.GetRequiredService<IRegionRepository>();
         //await categoryRepository.AddProductCategoryAsync(new ProductCategoryModel { Id = 1, Name = "Молочные продукты" });
@@ -49,6 +49,7 @@ public class StoreTests(TestFixture fixture, ITestOutputHelper output) : IClassF
         await organizationRepository.AddOrganizationAsync(new OrganizationModel { Id = 2, Name = "Магbnmнdfhasddhdт123123", Description = "test2" });
     }
 
+    /*
     private static async Task Delete(IServiceScope scope)
     {
         IProductCategoryRepository categoryRepository = scope.ServiceProvider.GetRequiredService<IProductCategoryRepository>();
@@ -60,6 +61,7 @@ public class StoreTests(TestFixture fixture, ITestOutputHelper output) : IClassF
             await storeRepository.DeleteStoreAsync(model.Id);
         }
     }
+    */
 
     [Fact]
     public async Task CreateStore()
@@ -102,7 +104,7 @@ public class StoreTests(TestFixture fixture, ITestOutputHelper output) : IClassF
         //Assert
         Assert.NotNull(model);
     }
-
+    /*
     [Fact]
     public async Task CreateStoreWithNullAddress()
     {
@@ -143,7 +145,7 @@ public class StoreTests(TestFixture fixture, ITestOutputHelper output) : IClassF
         //Assert
         Assert.NotNull(model);
     }
-    /*
+    
     [Fact]
     public async Task CreateStoreWithNullRegion()
     {

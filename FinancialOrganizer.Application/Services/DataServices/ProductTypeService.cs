@@ -4,6 +4,7 @@ using FinancialOrganizer.Application.Services.Validation;
 using FinancialOrganizer.Core.Abstractions;
 using FinancialOrganizer.Core.Exceptions;
 using FinancialOrganizer.Core.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace FinancialOrganizer.Application.Services.DataServices;
 
@@ -51,6 +52,10 @@ public class ProductTypeService(IValidator<ProductTypeModel> validator, IProduct
             await _productTypeRepository.AddProductTypeAsync(productType, cancellationToken);
             return ServiceResult.Success();
         }
+        catch (DbUpdateException)
+        {
+            return ServiceResult.Failure("Не удалось создать тип продукта");
+        }
         catch (Exception ex)
         {
             return ServiceResult.Failure(ex.Message);
@@ -70,6 +75,10 @@ public class ProductTypeService(IValidator<ProductTypeModel> validator, IProduct
 
             await _productTypeRepository.UpdateProductTypeAsync(productType, cancellationToken);
             return ServiceResult.Success();
+        }
+        catch (InvalidOperationException)
+        {
+            return ServiceResult.Failure("Неудалось обновить данные");
         }
         catch (Exception ex)
         {

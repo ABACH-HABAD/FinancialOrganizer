@@ -187,7 +187,7 @@ public class ConsumptionTypeTests(TestFixture fixture, ITestOutputHelper output)
         });
 
         //Assert
-        Assert.False(hasError);
+        Assert.True(hasError);
     }
 
     [Fact]

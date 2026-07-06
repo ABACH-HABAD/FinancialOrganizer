@@ -67,6 +67,10 @@ public class OrganizationService(IValidator<OrganizationModel> validator, IOrgan
             await _organizationRepository.UpdateOrganizationAsync(organization, cancellationToken);
             return ServiceResult.Success();
         }
+        catch (InvalidOperationException)
+        {
+            return ServiceResult.Failure("Неудалось обновить данные");
+        }
         catch (Exception ex)
         {
             return ServiceResult.Failure(ex.Message);

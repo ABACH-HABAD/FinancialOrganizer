@@ -9,6 +9,8 @@ namespace FinancialOrganizer.Application.Services.DataServices;
 
 public class RegionService(IValidator<RegionModel> validator, IRegionRepository regionRepository) : IRegionService
 {
+    private const int InterregionalId = 1;
+
     private readonly IValidator<RegionModel> _validator = validator;
     private readonly IRegionRepository _regionRepository = regionRepository;
 
@@ -97,6 +99,10 @@ public class RegionService(IValidator<RegionModel> validator, IRegionRepository 
             return ServiceResult.Success();
 
         }
+        catch (InvalidOperationException)
+        {
+            return ServiceResult.Failure("Неудалось обновить данные");
+        }
         catch (Exception ex)
         {
             return ServiceResult.Failure(ex.Message);
@@ -107,27 +113,11 @@ public class RegionService(IValidator<RegionModel> validator, IRegionRepository 
     {
         try
         {
+            if (id == InterregionalId) return ServiceResult.Failure("Нельзя удалить регион: Межрегиональный");
+
             await _regionRepository.DeleteRegionAsync(id, cancellationToken);
             return ServiceResult.Success();
 
-        }
-        catch (Exception ex)
-        {
-            return ServiceResult.Failure(ex.Message);
-        }
-    }
-
-    public async Task<ServiceResult> DeleteAsync(string name, CancellationToken cancellationToken = default)
-    {
-        try
-        {
-            await _regionRepository.DeleteRegionAsync(name, cancellationToken);
-            return ServiceResult.Success();
-
-        }
-        catch (DeleteOperationException)
-        {
-            return ServiceResult.Failure("Невозможно удалить!");
         }
         catch (Exception ex)
         {

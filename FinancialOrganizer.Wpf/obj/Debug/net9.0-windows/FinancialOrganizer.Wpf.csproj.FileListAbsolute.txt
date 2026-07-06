@@ -125,3 +125,4 @@ C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Wpf\obj\Debug\net9.
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Wpf\obj\Debug\net9.0-windows\FinancialOrganizer.Wpf.pdb
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Wpf\obj\Debug\net9.0-windows\FinancialOrganizer.Wpf.genruntimeconfig.cache
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Wpf\obj\Debug\net9.0-windows\ref\FinancialOrganizer.Wpf.dll
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Wpf\obj\Debug\net9.0-windows\FinancialOrganizer.Wpf.sourcelink.json
