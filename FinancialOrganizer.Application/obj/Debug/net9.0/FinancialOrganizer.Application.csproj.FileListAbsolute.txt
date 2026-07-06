@@ -1,0 +1,17 @@
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\bin\Debug\net9.0\FinancialOrganizer.Application.deps.json
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\bin\Debug\net9.0\FinancialOrganizer.Application.dll
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\bin\Debug\net9.0\FinancialOrganizer.Application.pdb
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\bin\Debug\net9.0\FinancialOrganizer.Core.dll
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\bin\Debug\net9.0\FinancialOrganizer.Database.dll
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\bin\Debug\net9.0\FinancialOrganizer.Core.pdb
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\bin\Debug\net9.0\FinancialOrganizer.Database.pdb
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\FinancialOrganizer.Application.csproj.AssemblyReference.cache
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\FinancialOrganizer.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\FinancialOrganizer.Application.AssemblyInfoInputs.cache
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\FinancialOrganizer.Application.AssemblyInfo.cs
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\FinancialOrganizer.Application.csproj.CoreCompileInputs.cache
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\Financia.92F457CB.Up2Date
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\FinancialOrganizer.Application.dll
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\refint\FinancialOrganizer.Application.dll
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\FinancialOrganizer.Application.pdb
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Application\obj\Debug\net9.0\ref\FinancialOrganizer.Application.dll

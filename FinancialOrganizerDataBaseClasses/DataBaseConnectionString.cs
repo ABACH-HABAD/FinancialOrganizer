@@ -1,3 +1,0 @@
-﻿namespace FinancialOrganizerDataBaseClasses;
-
-public record DataBaseConnectionString(string ConnectionString);

@@ -1,0 +1,761 @@
+﻿using System.Collections.ObjectModel;
+using System.Windows.Input;
+using FinancialOrganizer.Core.Models;
+using FinancialOrganizer.Application.Abstractions.Services;
+using FinancialOrganizer.Application.ViewModels.Base;
+using FinancialOrganizer.Application.ViewModels.Base.Commands;
+using FinancialOrganizer.Application.ViewModels.Base.DataRequests;
+using FinancialOrganizer.Application.ViewModels.DialogViewModels;
+
+namespace FinancialOrganizer.Application.ViewModels;
+
+public class MainViewModel : BaseDataViewModel
+{
+    public ObservableCollection<ConsumptionTypeModel> ConsumptionTypes { get; } = [];
+    public ObservableCollection<ProductCategoryModel> ProductCategories { get; } = [];
+    public ObservableCollection<ProductTypeModel> ProductTypes { get; } = [];
+    public ObservableCollection<RegionModel> Regions { get; } = [];
+    public ObservableCollection<OrganizationModel> Organizations { get; } = [];
+    public ObservableCollection<StoreModel> Stores { get; } = [];
+    public ObservableCollection<PaymentTypeModel> PaymentTypes { get; } = [];
+
+    //ConsumptionType
+    private ConsumptionTypeModel _selectedConsumptionType = null!;
+    public ConsumptionTypeModel SelectedConsumptionType
+    {
+        get => _selectedConsumptionType;
+        set
+        {
+            ChangeProperty(ref _selectedConsumptionType, value);
+        }
+    }
+
+    private bool _isAddingConsumptionType;
+    public bool IsAddingConsumptionType
+    {
+        get => _isAddingConsumptionType;
+        set
+        {
+            ChangeProperty(ref _isAddingConsumptionType, value);
+        }
+    }
+
+    private bool _isUpdatingConsumptionType;
+    public bool IsUpdatingConsumptionType
+    {
+        get => _isUpdatingConsumptionType;
+        set
+        {
+            ChangeProperty(ref _isUpdatingConsumptionType, value);
+        }
+    }
+
+    private bool _isDeletingConsumptionType;
+    public bool IsDeletingConsumptionType
+    {
+        get => _isDeletingConsumptionType;
+        set
+        {
+            ChangeProperty(ref _isDeletingConsumptionType, value);
+        }
+    }
+
+    //ProductCategory
+    private ProductCategoryModel _selectedProductCategory = null!;
+    public ProductCategoryModel SelectedProductCategory
+    {
+        get => _selectedProductCategory;
+        set
+        {
+            ChangeProperty(ref _selectedProductCategory, value);
+        }
+    }
+
+    private bool _isAddingProductCategory;
+    public bool IsAddingProductCategory
+    {
+        get => _isAddingProductCategory;
+        set
+        {
+            ChangeProperty(ref _isAddingProductCategory, value);
+        }
+    }
+
+    private bool _isUpdatingProductCategory;
+    public bool IsUpdatingProductCategory
+    {
+        get => _isUpdatingProductCategory;
+        set
+        {
+            ChangeProperty(ref _isUpdatingProductCategory, value);
+        }
+    }
+
+    private bool _isDeletingProductCategory;
+    public bool IsDeletingProductCategory
+    {
+        get => _isDeletingProductCategory;
+        set
+        {
+            ChangeProperty(ref _isDeletingProductCategory, value);
+        }
+    }
+
+    //ProductType
+    private ProductTypeModel _selectedProductType = null!;
+    public ProductTypeModel SelectedProductType
+    {
+        get => _selectedProductType;
+        set
+        {
+            ChangeProperty(ref _selectedProductType, value);
+        }
+    }
+
+    private bool _isAddingProductType;
+    public bool IsAddingProductType
+    {
+        get => _isAddingProductType;
+        set
+        {
+            ChangeProperty(ref _isAddingProductType, value);
+        }
+    }
+
+    private bool _isUpdatingProductType;
+    public bool IsUpdatingProductType
+    {
+        get => _isUpdatingProductType;
+        set
+        {
+            ChangeProperty(ref _isUpdatingProductType, value);
+        }
+    }
+
+    private bool _isDeletingProductType;
+    public bool IsDeletingProductType
+    {
+        get => _isDeletingProductType;
+        set
+        {
+            ChangeProperty(ref _isDeletingProductType, value);
+        }
+    }
+
+    //Region
+    private RegionModel _selectedRegion = null!;
+    public RegionModel SelectedRegion
+    {
+        get => _selectedRegion;
+        set
+        {
+            ChangeProperty(ref _selectedRegion, value);
+        }
+    }
+
+    private bool _isAddingRegion;
+    public bool IsAddingRegion
+    {
+        get => _isAddingRegion;
+        set
+        {
+            ChangeProperty(ref _isAddingRegion, value);
+        }
+    }
+
+    private bool _isUpdatingRegion;
+    public bool IsUpdatingRegion
+    {
+        get => _isUpdatingRegion;
+        set
+        {
+            ChangeProperty(ref _isUpdatingRegion, value);
+        }
+    }
+
+    private bool _isDeletingRegion;
+    public bool IsDeletingRegion
+    {
+        get => _isDeletingRegion;
+        set
+        {
+            ChangeProperty(ref _isDeletingRegion, value);
+        }
+    }
+
+    //Store
+    private StoreModel _selectedStore = null!;
+    public StoreModel SelectedStore
+    {
+        get => _selectedStore;
+        set
+        {
+            ChangeProperty(ref _selectedStore, value);
+        }
+    }
+
+    private bool _isAddingStore;
+    public bool IsAddingStore
+    {
+        get => _isAddingStore;
+        set
+        {
+            ChangeProperty(ref _isAddingStore, value);
+        }
+    }
+
+    private bool _isUpdatingStore;
+    public bool IsUpdatingStore
+    {
+        get => _isUpdatingStore;
+        set
+        {
+            ChangeProperty(ref _isUpdatingStore, value);
+        }
+    }
+
+    private bool _isDeletingStore;
+    public bool IsDeletingStore
+    {
+        get => _isDeletingStore;
+        set
+        {
+            ChangeProperty(ref _isDeletingStore, value);
+        }
+    }
+
+    //Organization
+    private OrganizationModel _selectedOrganization = null!;
+    public OrganizationModel SelectedOrganization
+    {
+        get => _selectedOrganization;
+        set
+        {
+            ChangeProperty(ref _selectedOrganization, value);
+        }
+    }
+
+    private bool _isAddingOrganization;
+    public bool IsAddingOrganization
+    {
+        get => _isAddingOrganization;
+        set
+        {
+            ChangeProperty(ref _isAddingOrganization, value);
+        }
+    }
+
+    private bool _isUpdatingOrganization;
+    public bool IsUpdatingOrganization
+    {
+        get => _isUpdatingOrganization;
+        set
+        {
+            ChangeProperty(ref _isUpdatingOrganization, value);
+        }
+    }
+
+    private bool _isDeletingOrganization;
+    public bool IsDeletingOrganization
+    {
+        get => _isDeletingOrganization;
+        set
+        {
+            ChangeProperty(ref _isDeletingOrganization, value);
+        }
+    }
+
+    //PaymentType
+    private PaymentTypeModel _selectedPaymentType = null!;
+    public PaymentTypeModel SelectedPaymentType
+    {
+        get => _selectedPaymentType;
+        set
+        {
+            ChangeProperty(ref _selectedPaymentType, value);
+        }
+    }
+
+    private bool _isAddingPaymentType;
+    public bool IsAddingPaymentType
+    {
+        get => _isAddingPaymentType;
+        set
+        {
+            ChangeProperty(ref _isAddingPaymentType, value);
+        }
+    }
+
+    private bool _isUpdatingPaymentType;
+    public bool IsUpdatingPaymentType
+    {
+        get => _isUpdatingPaymentType;
+        set
+        {
+            ChangeProperty(ref _isUpdatingPaymentType, value);
+        }
+    }
+
+    private bool _isDeletingPaymentType;
+    public bool IsDeletingPaymentType
+    {
+        get => _isDeletingPaymentType;
+        set
+        {
+            ChangeProperty(ref _isDeletingPaymentType, value);
+        }
+    }
+
+    //Loaders
+    public ICommand LoadConsumptionTypesCommand { get; }
+    public ICommand LoadProductCategoriesCommand { get; }
+    public ICommand LoadProductTypesCommand { get; }
+    public ICommand LoadRegionsCommand { get; }
+    public ICommand LoadOrganizationsCommand { get; }
+    public ICommand LoadStoresCommand { get; }
+    public ICommand LoadPaymentTypesCommand { get; }
+
+    //ConsumptionType
+    public ICommand AddConsumptionTypeCommand { get; }
+    public ICommand UpdateConsumptionTypeCommand { get; }
+    public ICommand DeleteConsumptionTypeCommand { get; }
+
+    //ProductCategory
+    public ICommand AddProductCategoryCommand { get; }
+    public ICommand UpdateProductCategoryCommand { get; }
+    public ICommand DeleteProductCategoryCommand { get; }
+
+    //ProductType
+    public ICommand AddProductTypeCommand { get; }
+    public ICommand UpdateProductTypeCommand { get; }
+    public ICommand DeleteProductTypeCommand { get; }
+
+    //Region
+    public ICommand AddRegionCommand { get; }
+    public ICommand UpdateRegionCommand { get; }
+    public ICommand DeleteRegionCommand { get; }
+
+    //Organization
+    public ICommand AddOrganizationCommand { get; }
+    public ICommand UpdateOrganizationCommand { get; }
+    public ICommand DeleteOrganizationCommand { get; }
+
+    //Store
+    public ICommand AddStoreCommand { get; }
+    public ICommand UpdateStoreCommand { get; }
+    public ICommand DeleteStoreCommand { get; }
+
+    //PaymentType
+    public ICommand AddPaymentTypeCommand { get; }
+    public ICommand UpdatePaymentTypeCommand { get; }
+    public ICommand DeletePaymentTypeCommand { get; }
+
+    public MainViewModel
+    (
+        IScopeService scopeService,
+        IMessageService messageService,
+        IDialogService dialogService,
+        IResultMessageService resultMessageService
+    ) : base
+    (
+        scopeService,
+        messageService,
+        dialogService,
+        resultMessageService
+    )
+    {
+        //Loads
+        LoadConsumptionTypesCommand = new AsyncRelayCommand(LoadConsumptionTypesAsync);
+        LoadProductCategoriesCommand = new AsyncRelayCommand(LoadProductCategoriesAsync);
+        LoadProductTypesCommand = null!; // new AsyncRelayCommand(LoadPro);
+        LoadRegionsCommand = new AsyncRelayCommand(LoadRegionsAsync);
+        LoadOrganizationsCommand = new AsyncRelayCommand(LoadOrganizationAsync);
+        LoadStoresCommand = new AsyncRelayCommand(LoadStoresAllAsync);
+        LoadPaymentTypesCommand = new AsyncRelayCommand(LoadPayTypesAsync);
+
+        AddConsumptionTypeCommand = new AsyncRelayCommand(AddConsumptionTypeAsync, CanAddConsumptionType);
+        UpdateConsumptionTypeCommand = new AsyncRelayCommand<ConsumptionTypeModel>(UpdateConsumptionTypeAsync, CanUpdateConsumptionType);
+        DeleteConsumptionTypeCommand = new AsyncRelayCommand<ConsumptionTypeModel>(DeleteConsumptionTypeAsync, CanDeleteConsuptionType);
+
+        AddProductCategoryCommand = new AsyncRelayCommand(AddProductCategoryAsync, CanAddProductCategory);
+        UpdateProductCategoryCommand = new AsyncRelayCommand<ProductCategoryModel>(UpdateProductCategotyAsync, CanUpdateProductCategory);
+        DeleteProductCategoryCommand = new AsyncRelayCommand<ProductCategoryModel>(DeleteProductCategotyAsync, CanDeleteProductCategory);
+
+        AddProductTypeCommand = new AsyncRelayCommand(AddProductTypesAsync, CanAddProductType);
+        UpdateProductTypeCommand = new AsyncRelayCommand<ProductTypeModel>(UpdateProductTypeAsync, CanUpdateProductType);
+        DeleteProductTypeCommand = new AsyncRelayCommand<ProductTypeModel>(DeleteProductTypeAsync, CanDeleteProductType);
+
+        AddRegionCommand = new AsyncRelayCommand(AddRegionAsync, CanAddRegion);
+        UpdateRegionCommand = new AsyncRelayCommand<RegionModel>(UpdateRegionAsync, CanUpdateRegion);
+        DeleteRegionCommand = new AsyncRelayCommand<RegionModel>(DeleteRegionAsync, CanDeleteRegion);
+
+        AddOrganizationCommand = new AsyncRelayCommand(AddOrganizationAsync, CanAddOrganization);
+        UpdateOrganizationCommand = new AsyncRelayCommand<OrganizationModel>(UpdateOrganizationAsync, CanUpdateOrganization);
+        DeleteOrganizationCommand = new AsyncRelayCommand<OrganizationModel>(DeleteOrganizationAsync, CanDeleteOrganization);
+
+        AddStoreCommand = new AsyncRelayCommand(AddStoreAsync);
+        UpdateStoreCommand = new AsyncRelayCommand<StoreModel>(UpdateStoreAsync, CanUpdateStore);
+        DeleteStoreCommand = new AsyncRelayCommand<StoreModel>(DeleteStoreAsync, CanDeleteStore);
+
+        AddPaymentTypeCommand = new AsyncRelayCommand(AddPayTypeAsync, CanAddPaymentType);
+        UpdatePaymentTypeCommand = new AsyncRelayCommand<PaymentTypeModel>(UpdatePaymentTypeAsync, CanUpdatePaymentType);
+        DeletePaymentTypeCommand = new AsyncRelayCommand<PaymentTypeModel>(DeletePaymentTypeAsync, CanDeletePaymentType);
+
+        //ExecuteLoads
+        LoadConsumptionTypesCommand.Execute(null);
+        LoadProductCategoriesCommand.Execute(null);
+        //LoadProductTypes.Execute(null);
+        LoadRegionsCommand.Execute(null);
+        LoadOrganizationsCommand.Execute(null);
+        LoadStoresCommand.Execute(null);
+        LoadPaymentTypesCommand.Execute(null);
+    }
+
+
+
+    //Транзакции
+
+    //Типы оплаты
+    public async Task LoadConsumptionTypesAsync()
+    {
+        await LoadDataAsync<IConsumptionTypeService, ConsumptionTypeModel>(new LoadDataRequest<ConsumptionTypeModel>(ConsumptionTypes));
+    }
+
+    private async Task AddConsumptionTypeAsync()
+    {
+        IsAddingConsumptionType = true;
+        await AddDataAsync<IConsumptionTypeService, ConsumptionTypeDialogViewModel, ConsumptionTypeModel>(new CreateDataRequest
+        (
+            DialogTitle: "Добавление типа расходов",
+            DataReloadCommand: LoadConsumptionTypesCommand
+        ));
+        IsAddingConsumptionType = false;
+    }
+
+    private async Task UpdateConsumptionTypeAsync(ConsumptionTypeModel consumptionType)
+    {
+        IsUpdatingConsumptionType = true;
+        await UpdateDataAsync<IConsumptionTypeService, ConsumptionTypeDialogViewModel, ConsumptionTypeModel>(new UpdateDataRequest<ConsumptionTypeModel>
+        (
+            DialogTitle: $"Редактирование типа расходов {consumptionType.Name}",
+            Data: consumptionType,
+            DataReloadCommand: LoadConsumptionTypesCommand
+        ));
+        IsUpdatingConsumptionType = false;
+    }
+
+    private async Task DeleteConsumptionTypeAsync(ConsumptionTypeModel consumptionType)
+    {
+        IsDeletingConsumptionType = true;
+        await DeleteDataAsync<IConsumptionTypeService, ConsumptionTypeModel>(new DeleteDataRequest<ConsumptionTypeModel>
+        (
+            Title: $"Удаление типа расходов {consumptionType.Name}",
+            Message: $"Вы уверены что хотите удалить тип расходов {consumptionType.Name}?",
+            Data: consumptionType,
+            DataReloadCommand: LoadConsumptionTypesCommand
+        ));
+        IsDeletingConsumptionType = false;
+    }
+
+    //Типы продуктов
+    private async Task AddProductTypesAsync()
+    {
+        IsAddingProductType = true;
+        await AddDataAsync<IProductTypeService, ProductTypeDialogViewModel, ProductTypeModel>(new CreateDataRequest
+        (
+            DialogTitle: "Добавление типа продуктов",
+            DataReloadCommand: LoadProductCategoriesCommand
+        ));
+        IsAddingProductType = false;
+    }
+
+    private async Task UpdateProductTypeAsync(ProductTypeModel productType)
+    {
+        IsUpdatingProductType = true;
+        await UpdateDataAsync<IProductTypeService, ProductTypeDialogViewModel, ProductTypeModel>(new UpdateDataRequest<ProductTypeModel>
+        (
+            DialogTitle: $"Редактирование типа продуктов {productType.Name}",
+            Data: productType,
+            DataReloadCommand: LoadProductTypesCommand
+        ));
+        IsUpdatingProductType = false;
+    }
+
+    private async Task DeleteProductTypeAsync(ProductTypeModel productType)
+    {
+        IsDeletingProductType = true;
+        await DeleteDataAsync<IProductTypeService, ProductTypeModel>(new DeleteDataRequest<ProductTypeModel>
+        (
+            Title: $"Удаление типа продуктов {productType.Name}",
+            Message: $"Вы уверены, что хотите удалить тип продуктов {productType.Name}?",
+            Data: productType,
+            DataReloadCommand: LoadProductTypesCommand
+        ));
+        IsDeletingProductType = false;
+    }
+
+    //Категории продуктов
+    private async Task LoadProductCategoriesAsync()
+    {
+        await LoadDataAsync<IProductCategoryService, ProductCategoryModel>(new LoadDataRequest<ProductCategoryModel>(ProductCategories));
+    }
+
+    private async Task AddProductCategoryAsync()
+    {
+        IsAddingProductCategory = true;
+        await AddDataAsync<IProductCategoryService, ProductCategoryDialogViewModel, ProductCategoryModel>(new CreateDataRequest
+        (
+            DialogTitle: "Добавление категории продуктов",
+            DataReloadCommand: LoadProductCategoriesCommand
+        ));
+        IsAddingProductCategory = false;
+    }
+
+    private async Task UpdateProductCategotyAsync(ProductCategoryModel productCategory)
+    {
+        IsUpdatingProductCategory = true;
+        await UpdateDataAsync<IProductCategoryService, ProductCategoryDialogViewModel, ProductCategoryModel>(new UpdateDataRequest<ProductCategoryModel>
+        (
+            DialogTitle: $"Редактирование категории продуктов {productCategory.Name}",
+            Data: productCategory,
+            DataReloadCommand: LoadProductCategoriesCommand
+        ));
+        IsUpdatingProductCategory = false;
+    }
+
+    private async Task DeleteProductCategotyAsync(ProductCategoryModel productCategory)
+    {
+        IsDeletingProductCategory = true;
+        await DeleteDataAsync<IProductCategoryService, ProductCategoryModel>(new DeleteDataRequest<ProductCategoryModel>
+        (
+            Title: $"Удаление категории продуктов {productCategory.Name}",
+            Message: $"Вы уверены, что хотите удалить категорию продуктов {productCategory.Name}?",
+            Data: productCategory,
+            DataReloadCommand: LoadProductCategoriesCommand
+        ));
+        IsDeletingProductCategory = false;
+    }
+
+    //Регионы
+    private async Task LoadRegionsAsync()
+    {
+        await LoadDataAsync<IRegionService, RegionModel>(new LoadDataRequest<RegionModel>(Regions));
+    }
+
+    private async Task AddRegionAsync()
+    {
+        IsAddingRegion = true;
+        await AddDataAsync<IRegionService, RegionDialogViewModel, RegionModel>(new CreateDataRequest
+        (
+            DialogTitle: "Добавление региона",
+            DataReloadCommand: LoadRegionsCommand
+        ));
+        IsAddingRegion = true;
+    }
+
+    private async Task UpdateRegionAsync(RegionModel region)
+    {
+        IsUpdatingRegion = true;
+        await UpdateDataAsync<IRegionService, RegionDialogViewModel, RegionModel>(new UpdateDataRequest<RegionModel>
+        (
+            DialogTitle: $"Редактирование региона {region.Name}",
+            Data: region,
+            DataReloadCommand: LoadRegionsCommand
+        ));
+        IsUpdatingRegion = false;
+    }
+
+    private async Task DeleteRegionAsync(RegionModel region)
+    {
+        IsDeletingRegion = true;
+        await DeleteDataAsync<IRegionService, RegionModel>(new DeleteDataRequest<RegionModel>
+        (
+            Title: $"Удаление региона {region.Name}",
+            Message: $"Вы уверены, что хотите удалить регион {region.Name}?",
+            Data: region,
+            DataReloadCommand: LoadRegionsCommand
+        ));
+        IsDeletingRegion = false;
+    }
+
+    private static async Task SelectRegionAsync()
+    {
+        /*
+        if (sender is not Button button) throw new Exception("Отправителем может быть только кнопка");
+
+        if (button.DataContext is RegionModel regionModel)
+        {
+            await LoadStoresByRegionAsync(regionModel.Id);
+        }
+        */
+    }
+
+    //Организации
+    private async Task LoadOrganizationAsync()
+    {
+        await LoadDataAsync<IOrganizationService, OrganizationModel>(new LoadDataRequest<OrganizationModel>(Organizations));
+    }
+
+    private async Task AddOrganizationAsync()
+    {
+        IsAddingOrganization = true;
+        await AddDataAsync<IOrganizationService, OrganizationDialogViewModel, OrganizationModel>(new CreateDataRequest
+        (
+            DialogTitle: "Добавление организации",
+            DataReloadCommand: LoadOrganizationsCommand
+        ));
+        IsAddingOrganization = false;
+    }
+
+    private async Task UpdateOrganizationAsync(OrganizationModel organization)
+    {
+        IsUpdatingOrganization = true;
+        await UpdateDataAsync<IOrganizationService, OrganizationDialogViewModel, OrganizationModel>(new UpdateDataRequest<OrganizationModel>
+        (
+            DialogTitle: $"Редактирование организации {organization}",
+            Data: organization,
+            DataReloadCommand: LoadOrganizationsCommand
+        ));
+        IsUpdatingOrganization = false;
+    }
+
+    private async Task DeleteOrganizationAsync(OrganizationModel organization)
+    {
+        IsDeletingOrganization = true;
+        await DeleteDataAsync<IOrganizationService, OrganizationModel>(new DeleteDataRequest<OrganizationModel>
+        (
+            Title: $"Удаление организации {organization.Name}",
+            Message: $"Вы уверены, что хотите удалить организацию {organization.Name}?",
+            Data: organization,
+            DataReloadCommand: LoadOrganizationsCommand
+        ));
+        IsDeletingOrganization = false;
+    }
+
+    //Магазины
+    private async Task LoadStoresByRegionAsync() //int regionId
+    {
+        await LoadDataAsync<IStoreService, StoreModel>(new LoadDataRequest<StoreModel>(Stores));
+    }
+
+    private async Task LoadStoresAllAsync()
+    {
+        await LoadDataAsync<IStoreService, StoreModel>(new LoadDataRequest<StoreModel>(Stores));
+    }
+
+    private async Task AddStoreAsync()
+    {
+        IsAddingStore = true;
+        await AddDataAsync<IStoreService, StoreDialogViewModel, StoreModel>(new CreateDataRequest
+        (
+            DialogTitle: "Добавление магазина",
+            RequredData:
+            [
+                Organizations,
+                Regions
+            ],
+            DataReloadCommand: LoadStoresCommand
+        ));
+        IsAddingStore = false;
+    }
+
+    private async Task UpdateStoreAsync(StoreModel store)
+    {
+        IsUpdatingStore = true;
+        await UpdateDataAsync<IStoreService, StoreDialogViewModel, StoreModel>(new UpdateDataRequest<StoreModel>
+        (
+            DialogTitle: $"Редактирование магазина {store}",
+            Data: store,
+            RequredData:
+            [
+                Organizations,
+                Regions
+            ],
+            DataReloadCommand: LoadStoresCommand
+        ));
+        IsUpdatingStore = false;
+    }
+
+    private async Task DeleteStoreAsync(StoreModel store)
+    {
+        IsDeletingStore = true;
+        await DeleteDataAsync<IStoreService, StoreModel>(new DeleteDataRequest<StoreModel>
+        (
+            Title: $"Удаление магазина {store}",
+            Message: $"Вы уверены, что хотите удалить магазин {store}?",
+            Data: store,
+            DataReloadCommand: LoadStoresCommand
+        ));
+        IsDeletingStore = false;
+    }
+
+    //Типы оплаты
+    private async Task LoadPayTypesAsync()
+    {
+        await LoadDataAsync<IPaymentTypeService, PaymentTypeModel>(new LoadDataRequest<PaymentTypeModel>(PaymentTypes));
+    }
+
+    private async Task AddPayTypeAsync()
+    {
+        IsAddingPaymentType = true;
+        await AddDataAsync<IPaymentTypeService, PaymentTypeDialogViewModel, PaymentTypeModel>(new CreateDataRequest
+        (
+            DialogTitle: "Добавление типа оплаты",
+            DataReloadCommand: LoadPaymentTypesCommand
+        ));
+        IsAddingPaymentType = false;
+    }
+
+    private async Task UpdatePaymentTypeAsync(PaymentTypeModel paymentType)
+    {
+        IsUpdatingPaymentType = true;
+        await UpdateDataAsync<IPaymentTypeService, PaymentTypeDialogViewModel, PaymentTypeModel>(new UpdateDataRequest<PaymentTypeModel>
+        (
+            DialogTitle: $"Редактирование типы оплаты {paymentType.Name}",
+            Data: paymentType,
+            DataReloadCommand: LoadPaymentTypesCommand
+        ));
+        IsUpdatingPaymentType = false;
+    }
+
+    private async Task DeletePaymentTypeAsync(PaymentTypeModel paymentType)
+    {
+        IsDeletingPaymentType = true;
+        await DeleteDataAsync<IPaymentTypeService, PaymentTypeModel>(new DeleteDataRequest<PaymentTypeModel>
+        (
+            Title: $"Удаление типы оплаты {paymentType.Name}",
+            Message: $"Вы уверены, что хотите удалить тип оплаты {paymentType.Name}?",
+            Data: paymentType,
+            DataReloadCommand: LoadPaymentTypesCommand
+        ));
+        IsDeletingPaymentType = false;
+    }
+
+    private bool CanAddConsumptionType() => !IsAddingConsumptionType;
+    private bool CanUpdateConsumptionType(ConsumptionTypeModel parametr) => !IsUpdatingConsumptionType;
+    private bool CanDeleteConsuptionType(ConsumptionTypeModel parametr) => !IsDeletingConsumptionType;
+
+    private bool CanAddProductCategory() => !IsAddingProductCategory;
+    private bool CanUpdateProductCategory(ProductCategoryModel parametr) => !IsUpdatingProductCategory;
+    private bool CanDeleteProductCategory(ProductCategoryModel parametr) => !IsDeletingProductCategory;
+
+    private bool CanAddProductType() => !IsAddingProductType;
+    private bool CanUpdateProductType(ProductTypeModel parametr) => !IsUpdatingProductType;
+    private bool CanDeleteProductType(ProductTypeModel parametr) => !IsDeletingProductType;
+
+    private bool CanAddOrganization() => !IsAddingOrganization;
+    private bool CanUpdateOrganization(OrganizationModel parametr) => !IsUpdatingOrganization;
+    private bool CanDeleteOrganization(OrganizationModel parametr) => !IsDeletingOrganization;
+
+    private bool CanAddRegion() => !IsAddingRegion;
+    private bool CanUpdateRegion(RegionModel parametr) => !IsUpdatingRegion;
+    private bool CanDeleteRegion(RegionModel parametr) => !IsDeletingRegion;
+
+    private bool CanAddStore() => !IsAddingStore;
+    private bool CanUpdateStore(StoreModel parametr) => !IsUpdatingStore;
+    private bool CanDeleteStore(StoreModel parametr) => !IsDeletingStore;
+
+    private bool CanAddPaymentType() => !IsAddingPaymentType;
+    private bool CanUpdatePaymentType(PaymentTypeModel parametr) => !IsUpdatingPaymentType;
+    private bool CanDeletePaymentType(PaymentTypeModel parametr) => !IsDeletingPaymentType;
+}

@@ -1,4 +1,7 @@
 <Solution>
-  <Project Path="FinancialOrganizerDataBaseClasses/FinancialOrganizerDataBaseClasses.csproj" />
-  <Project Path="FinancialOrganizerWpf/FinancialOrganizerWpf.csproj" />
+  <Project Path="FinancialOrganizer.Application/FinancialOrganizer.Application.csproj" />
+  <Project Path="FinancialOrganizer.Core/FinancialOrganizer.Core.csproj" />
+  <Project Path="FinancialOrganizer.Database/FinancialOrganizer.Database.csproj" />
+  <Project Path="FinancialOrganizer.Wpf/FinancialOrganizer.Wpf.csproj" />
+  <Project Path="FinancialOrganizer.Test/FinancialOrganizer.Test.csproj" Id="8746ef3d-5797-462b-bfb6-be9b018f5423" />
 </Solution>
