@@ -11,6 +11,7 @@ namespace FinancialOrganizer.Application.ViewModels;
 
 public class MainViewModel : BaseDataViewModel
 {
+    public ObservableCollection<BaseTransactionModel> Transactions { get; } = [];
     public ObservableCollection<ConsumptionTypeModel> ConsumptionTypes { get; } = [];
     public ObservableCollection<ProductCategoryModel> ProductCategories { get; } = [];
     public ObservableCollection<ProductTypeModel> ProductTypes { get; } = [];
@@ -321,7 +322,6 @@ public class MainViewModel : BaseDataViewModel
     //Loaders
     public ICommand LoadConsumptionTypesCommand { get; }
     public ICommand LoadProductCategoriesCommand { get; }
-    public ICommand LoadProductTypesCommand { get; }
     public ICommand LoadRegionsCommand { get; }
     public ICommand LoadOrganizationsCommand { get; }
     public ICommand LoadStoresCommand { get; }
@@ -385,7 +385,6 @@ public class MainViewModel : BaseDataViewModel
         //Loads
         LoadConsumptionTypesCommand = new AsyncRelayCommand(LoadConsumptionTypesAsync);
         LoadProductCategoriesCommand = new AsyncRelayCommand(LoadProductCategoriesAsync);
-        LoadProductTypesCommand = null!; // new AsyncRelayCommand(LoadPro);
         LoadRegionsCommand = new AsyncRelayCommand(LoadRegionsAsync);
         LoadOrganizationsCommand = new AsyncRelayCommand(LoadOrganizationAsync);
         LoadStoresCommand = new AsyncRelayCommand(LoadStoresAllAsync);
@@ -400,7 +399,7 @@ public class MainViewModel : BaseDataViewModel
         UpdateProductCategoryCommand = new AsyncRelayCommand<ProductCategoryModel>(UpdateProductCategotyAsync, CanUpdateProductCategory);
         DeleteProductCategoryCommand = new AsyncRelayCommand<ProductCategoryModel>(DeleteProductCategotyAsync, CanDeleteProductCategory);
 
-        AddProductTypeCommand = new AsyncRelayCommand(AddProductTypesAsync, CanAddProductType);
+        AddProductTypeCommand = new AsyncRelayCommand<ProductCategoryModel>(AddProductTypesAsync, CanAddProductType);
         UpdateProductTypeCommand = new AsyncRelayCommand<ProductTypeModel>(UpdateProductTypeAsync, CanUpdateProductType);
         DeleteProductTypeCommand = new AsyncRelayCommand<ProductTypeModel>(DeleteProductTypeAsync, CanDeleteProductType);
 
@@ -427,7 +426,6 @@ public class MainViewModel : BaseDataViewModel
         //ExecuteLoads
         LoadConsumptionTypesCommand.Execute(null);
         LoadProductCategoriesCommand.Execute(null);
-        //LoadProductTypes.Execute(null);
         LoadRegionsCommand.Execute(null);
         LoadOrganizationsCommand.Execute(null);
         LoadStoresCommand.Execute(null);
@@ -480,13 +478,14 @@ public class MainViewModel : BaseDataViewModel
     }
 
     //Типы продуктов
-    private async Task AddProductTypesAsync()
+    private async Task AddProductTypesAsync(ProductCategoryModel productCategoryModel)
     {
         IsAddingProductType = true;
         await AddDataAsync<IProductTypeService, ProductTypeDialogViewModel, ProductTypeModel>(new CreateDataRequest
         (
             DialogTitle: "Добавление типа продуктов",
-            DataReloadCommand: LoadProductCategoriesCommand
+            DataReloadCommand: LoadProductCategoriesCommand,
+            RequredData: [productCategoryModel]
         ));
         IsAddingProductType = false;
     }
@@ -498,7 +497,7 @@ public class MainViewModel : BaseDataViewModel
         (
             DialogTitle: $"Редактирование типа продуктов {productType.Name}",
             Data: productType,
-            DataReloadCommand: LoadProductTypesCommand
+            DataReloadCommand: LoadProductCategoriesCommand
         ));
         IsUpdatingProductType = false;
     }
@@ -511,7 +510,7 @@ public class MainViewModel : BaseDataViewModel
             Title: $"Удаление типа продуктов {productType.Name}",
             Message: $"Вы уверены, что хотите удалить тип продуктов {productType.Name}?",
             Data: productType,
-            DataReloadCommand: LoadProductTypesCommand
+            DataReloadCommand: LoadProductCategoriesCommand
         ));
         IsDeletingProductType = false;
     }
@@ -572,7 +571,7 @@ public class MainViewModel : BaseDataViewModel
             DialogTitle: "Добавление региона",
             DataReloadCommand: LoadRegionsCommand
         ));
-        IsAddingRegion = true;
+        IsAddingRegion = false;
     }
 
     private async Task UpdateRegionAsync(RegionModel region)
@@ -805,7 +804,7 @@ public class MainViewModel : BaseDataViewModel
     private bool CanUpdateProductCategory(ProductCategoryModel parametr) => !IsUpdatingProductCategory;
     private bool CanDeleteProductCategory(ProductCategoryModel parametr) => !IsDeletingProductCategory;
 
-    private bool CanAddProductType() => !IsAddingProductType;
+    private bool CanAddProductType(ProductCategoryModel parametr) => !IsAddingProductType;
     private bool CanUpdateProductType(ProductTypeModel parametr) => !IsUpdatingProductType;
     private bool CanDeleteProductType(ProductTypeModel parametr) => !IsDeletingProductType;
 

@@ -4,6 +4,8 @@ using FinancialOrganizer.Core.Models;
 using FinancialOrganizer.Database.Data;
 using FinancialOrganizer.Database.Data.Entities;
 using FinancialOrganizer.Database.Data.Projections.QueryExtencions;
+using Microsoft.Data.Sqlite;
+using FinancialOrganizer.Core.Exceptions;
 
 namespace FinancialOrganizer.Database.Repository;
 
@@ -52,19 +54,33 @@ public class ProductCategoryRepository(ApplicationContext applicationContext) : 
 
     public async Task DeleteProductCategoryAsync(int productCategotyId, CancellationToken cancellationToken = default)
     {
-        await _applicationContext.ProductCategories
-        .Where(productCategory => productCategory.Id == productCategotyId)
-        .ExecuteDeleteAsync(cancellationToken);
+        try
+        {
+            await _applicationContext.ProductCategories
+            .Where(productCategory => productCategory.Id == productCategotyId)
+            .ExecuteDeleteAsync(cancellationToken);
 
-        await _applicationContext.SaveChangesAsync(cancellationToken);
+            await _applicationContext.SaveChangesAsync(cancellationToken);
+        }
+        catch(SqliteException)
+        {
+            throw new DeleteOperationException();
+        }
     }
 
     public async Task DeleteProductCategoryAsync(string productCategotyName, CancellationToken cancellationToken = default)
     {
-        await _applicationContext.ProductCategories
-        .Where(productCategory => productCategory.Name == productCategotyName)
-        .ExecuteDeleteAsync(cancellationToken);
+        try
+        {
+            await _applicationContext.ProductCategories
+            .Where(productCategory => productCategory.Name == productCategotyName)
+            .ExecuteDeleteAsync(cancellationToken);
 
-        await _applicationContext.SaveChangesAsync(cancellationToken);
+            await _applicationContext.SaveChangesAsync(cancellationToken);
+        }
+        catch (SqliteException)
+        {
+            throw new DeleteOperationException();
+        }
     }
 }

@@ -16,5 +16,5 @@ C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Wpf\App.xaml
 241-18999794
 Styles\DataWindowsStyles.xaml;Styles\DefaultStyles.xaml;Styles\ItemsControlsStyles.xaml;Styles\UiStyle.xaml;Windows\DialogWindows\ConsumptionTypeDialogWindow.xaml;Windows\DialogWindows\IncomeSourceDialogWindow.xaml;Windows\DialogWindows\OrganizationDialogWindow.xaml;Windows\DialogWindows\PaymentTypeDialogWindow.xaml;Windows\DialogWindows\ProductCategoryDialogWindow.xaml;Windows\DialogWindows\ProductTypeDialogWindow.xaml;Windows\DialogWindows\RegionDialogWindow.xaml;Windows\DialogWindows\StoreDialogWindow.xaml;Windows\DialogWindows\TransactionDialogWindow.xaml;Windows\MainWindow.xaml;
 
-False
+True
 

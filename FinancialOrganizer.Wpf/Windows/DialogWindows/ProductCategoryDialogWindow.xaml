@@ -27,7 +27,7 @@
                 Grid.Column="1" 
                 x:Name="NameTextBox"
                 Style="{StaticResource DataWindowTextBox}"
-                Text="{Binding ProductCategorynName, UpdateSourceTrigger=PropertyChanged}"/>
+                Text="{Binding ProductCategoryName, UpdateSourceTrigger=PropertyChanged}"/>
         </Grid>
         <Grid Grid.Row="1" Style="{StaticResource DataWindowInnerGrid}">
             <Grid.ColumnDefinitions>

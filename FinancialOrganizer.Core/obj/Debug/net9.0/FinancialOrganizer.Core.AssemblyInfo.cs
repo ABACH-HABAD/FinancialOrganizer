@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FinancialOrganizer.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bccb4674076ff6295cbf8b5784cc1d96ae70d1d5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+361174f83d642eccc72c622d3c5a54bfa0450028")]
 [assembly: System.Reflection.AssemblyProductAttribute("FinancialOrganizer.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FinancialOrganizer.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

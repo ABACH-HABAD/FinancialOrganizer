@@ -14,8 +14,8 @@
         <Setter Property="FontSize" Value="16"/>
         <Setter Property="Margin" Value="3"/>
         <Setter Property="Padding" Value="1"/>
-        <Setter Property="MinHeight" Value="15"/>
-        <Setter Property="MinWidth" Value="15"/>
+        <Setter Property="MinHeight" Value="10"/>
+        <Setter Property="MinWidth" Value="10"/>
         <Setter Property="Template">
             <Setter.Value>
                 <ControlTemplate TargetType="Button">
