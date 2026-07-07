@@ -9,3 +9,4 @@ C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9.0\refint\FinancialOrganizer.Core.dll
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9.0\FinancialOrganizer.Core.pdb
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9.0\ref\FinancialOrganizer.Core.dll
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9.0\FinancialOrganizer.Core.sourcelink.json

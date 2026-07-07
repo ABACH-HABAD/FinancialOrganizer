@@ -14,6 +14,7 @@ public class ProductCategoryTests(TestFixture fixture, ITestOutputHelper output)
     private const string NullErrorMessage = "Категория продукта отсутствует\n";
     private const string EmptyNameErrorMessage = "Название категории продукта не может быть пустым\n";
     private const string NullNameErrorMessage = "У категории продукта должно быть название\n";
+    private const string CantCreateErrorMessage = "Не удалось создать категорию товаров";
     private const string CantDeleteErrorMessage = "Данные получить не удалось";
     private const string CantUpdateErrorMessage = "Неудалось обновить данные";
 
@@ -74,6 +75,39 @@ public class ProductCategoryTests(TestFixture fixture, ITestOutputHelper output)
         //Act
         await RunTestAsync(async service =>
         {
+            result = await CreateTestAsync(service, model);
+        });
+
+
+        //Assert
+        ServiceResult testResult = Result(
+            isErrorExpected: isErrorExpected,
+            expectedErrorMessage: exceptedErrorMessage,
+            model: model,
+            result: result
+        );
+        if (testResult.IsSuccess) Assert.True(testResult.IsSuccess);
+        else Assert.Fail(testResult.Message);
+    }
+
+    [Fact]
+    public async Task CreateSameProductCategory()
+    {
+        //Arrange
+        ProductCategoryModel model = new()
+        {
+            Id = 1,
+            Name = _firstName,
+        };
+        bool isErrorExpected = true;
+        string exceptedErrorMessage = CantCreateErrorMessage;
+
+        DataResult<ProductCategoryModel> result = null!;
+
+        //Act
+        await RunTestAsync(async service =>
+        {
+            await CreateTestAsync(service, model);
             result = await CreateTestAsync(service, model);
         });
 

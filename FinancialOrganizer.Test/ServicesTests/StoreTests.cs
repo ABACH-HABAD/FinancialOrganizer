@@ -129,6 +129,41 @@ public class StoreTests(TestFixture fixture, ITestOutputHelper output) : BaseDat
     }
 
     [Fact]
+    public async Task CreateSameStore()
+    {
+        //Arrange
+        StoreModel model = new()
+        {
+            Id = 1,
+            Address = _firstAddress,
+            Region = new() { Id = 2, Name = _firstRegionName },
+            Organization = new() { Id = 1, Name = _firstOrganizationName },
+        };
+        bool isErrorExpected = false;
+        string exceptedErrorMessage = ServiceResult.OK;
+
+        DataResult<StoreModel> result = null!;
+
+        //Act
+        await RunTestAsync(async service =>
+        {
+            await CreateTestAsync(service, model);
+            result = await CreateTestAsync(service, model);
+        });
+
+
+        //Assert
+        ServiceResult testResult = Result(
+            isErrorExpected: isErrorExpected,
+            expectedErrorMessage: exceptedErrorMessage,
+            model: model,
+            result: result
+        );
+        if (testResult.IsSuccess) Assert.True(testResult.IsSuccess);
+        else Assert.Fail(testResult.Message);
+    }
+
+    [Fact]
     public async Task CreateStoreWithEmptyAddress()
     {
         StoreModel model = new()

@@ -1,9 +1,10 @@
-﻿using FinancialOrganizer.Core.Abstractions;
-using FinancialOrganizer.Core.Exceptions;
-using FinancialOrganizer.Core.Models;
-using FinancialOrganizer.Application.Abstractions.Services;
+﻿using FinancialOrganizer.Application.Abstractions.Services;
 using FinancialOrganizer.Application.Services.Results;
 using FinancialOrganizer.Application.Services.Validation;
+using FinancialOrganizer.Core.Abstractions;
+using FinancialOrganizer.Core.Exceptions;
+using FinancialOrganizer.Core.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace FinancialOrganizer.Application.Services.DataServices;
 
@@ -50,6 +51,10 @@ public class OrganizationService(IValidator<OrganizationModel> validator, IOrgan
 
             await _organizationRepository.AddOrganizationAsync(organization, cancellationToken);
             return ServiceResult.Success();
+        }
+        catch (DbUpdateException)
+        {
+            return ServiceResult.Failure("Не удалось создать организацию");
         }
         catch (Exception ex)
         {

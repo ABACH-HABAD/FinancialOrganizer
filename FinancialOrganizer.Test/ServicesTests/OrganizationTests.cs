@@ -14,6 +14,7 @@ public class OrganizationTests(TestFixture fixture, ITestOutputHelper output) : 
     private const string NullErrorMessage = "Организация отсутствует\n";
     private const string EmptyNameErrorMessage = "Название организации не может быть пустым\n";
     private const string NullNameErrorMessage = "У организации должно быть название\n";
+    private const string CantCreateErrorMessage = "Не удалось создать организацию";
     private const string CantDeleteErrorMessage = "Данные получить не удалось";
     private const string CantUpdateErrorMessage = "Неудалось обновить данные";
 
@@ -74,6 +75,39 @@ public class OrganizationTests(TestFixture fixture, ITestOutputHelper output) : 
         //Act
         await RunTestAsync(async service =>
         {
+            result = await CreateTestAsync(service, model);
+        });
+
+
+        //Assert
+        ServiceResult testResult = Result(
+            isErrorExpected: isErrorExpected,
+            expectedErrorMessage: exceptedErrorMessage,
+            model: model,
+            result: result
+        );
+        if (testResult.IsSuccess) Assert.True(testResult.IsSuccess);
+        else Assert.Fail(testResult.Message);
+    }
+
+    [Fact]
+    public async Task CreateSameOrganization()
+    {
+        //Arrange
+        OrganizationModel model = new()
+        {
+            Id = 1,
+            Name = _firstName,
+        };
+        bool isErrorExpected = true;
+        string exceptedErrorMessage = CantCreateErrorMessage;
+
+        DataResult<OrganizationModel> result = null!;
+
+        //Act
+        await RunTestAsync(async service =>
+        {
+            await CreateTestAsync(service, model);
             result = await CreateTestAsync(service, model);
         });
 

@@ -14,6 +14,7 @@ public class WindowViewModeViewMapService : IViewModelViewMap
         {typeof(ProductCategoryDialogViewModel), typeof(ProductCategoryDialogWindow) },
         {typeof(ProductTypeDialogViewModel), typeof(ProductTypeDialogWindow) },
         {typeof(RegionDialogViewModel), typeof(RegionDialogWindow) },
+        {typeof(IncomeSourceDialogViewModel), typeof(IncomeSourceDialogWindow) },
         {typeof(StoreDialogViewModel), typeof(StoreDialogWindow) },
     };
 

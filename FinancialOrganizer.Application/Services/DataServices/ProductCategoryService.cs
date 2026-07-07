@@ -4,6 +4,7 @@ using FinancialOrganizer.Application.Services.Validation;
 using FinancialOrganizer.Core.Abstractions;
 using FinancialOrganizer.Core.Exceptions;
 using FinancialOrganizer.Core.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace FinancialOrganizer.Application.Services.DataServices;
 
@@ -50,7 +51,10 @@ public class ProductCategoryService(IValidator<ProductCategoryModel> validator, 
 
             await _productCategoryRepository.AddProductCategoryAsync(productCategoryModel, cancellationToken);
             return ServiceResult.Success();
-
+        }
+        catch (DbUpdateException)
+        {
+            return ServiceResult.Failure("Не удалось создать категорию товаров");
         }
         catch (Exception ex)
         {

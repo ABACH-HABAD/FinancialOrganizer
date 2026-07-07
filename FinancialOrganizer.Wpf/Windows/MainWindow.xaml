@@ -59,35 +59,41 @@
                         <RowDefinition Height="15*"/>
                         <RowDefinition Height="3*"/>
                     </Grid.RowDefinitions>
-                    <ItemsControl ItemsSource="{Binding ConsumptionTypes}" x:Name="ConsumptionTypeControl">
-                        <ItemsControl.ItemTemplate>
-                            <DataTemplate>
-                                <Border Style="{StaticResource ItemBorder}">
-                                    <Grid>
-                                        <Grid.ColumnDefinitions>
-                                            <ColumnDefinition Width="5*"/>
-                                            <ColumnDefinition Width="1*"/>
-                                            <ColumnDefinition Width="1*"/>
-                                        </Grid.ColumnDefinitions>
-                                        <TextBlock 
+                    <ScrollViewer>
+                        <ItemsControl 
+                    ItemsSource="{Binding ConsumptionTypes}"
+                    x:Name="ConsumptionTypeControl">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Style="{StaticResource ItemBorder}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="5*"/>
+                                                <ColumnDefinition Width="1*"/>
+                                                <ColumnDefinition Width="1*"/>
+                                            </Grid.ColumnDefinitions>
+                                            <TextBlock 
                                         Style="{StaticResource ItemTextBlock}" 
                                         Text="{Binding Name}" 
                                         Grid.Column="0"/>
-                                        <Button 
+                                            <Button 
                                         Content="Редактировать"
                                         Grid.Column="1" 
                                         Name="UpdateConsumptionTypeButton"
-                                        Command="{Binding UpdateConsumptionTypeCommand}"/>
-                                        <Button 
+                                        Command="{Binding DataContext.UpdateConsumptionTypeCommand, RelativeSource={RelativeSource FindAncestor, AncestorType=ItemsControl}}"
+                                        CommandParameter="{Binding}"/>
+                                            <Button 
                                         Content="Удалить"
                                         Grid.Column="2" 
                                         Name="DeleteConsumptionTypeButton"
-                                        Command="{Binding DeleteConsumptionTypeCommand}"/>
-                                    </Grid>
-                                </Border>
-                            </DataTemplate>
-                        </ItemsControl.ItemTemplate>
-                    </ItemsControl>
+                                        Command="{Binding DataContext.DeleteConsumptionTypeCommand, RelativeSource={RelativeSource FindAncestor, AncestorType=ItemsControl}}"
+                                        CommandParameter="{Binding}"/>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
                     <Button 
                     Content="Добавить"
                     Grid.Row="1" 
@@ -399,17 +405,22 @@
                                                 <ColumnDefinition Width="1*"/>
                                                 <ColumnDefinition Width="1*"/>
                                             </Grid.ColumnDefinitions>
-                                            <TextBlock Style="{StaticResource ItemTextBlock}" Text="{Binding Name}" Grid.Column="0"/>
+                                            <TextBlock 
+                                            Style="{StaticResource ItemTextBlock}" 
+                                            Text="{Binding FullName}"
+                                            Grid.Column="0"/>
                                             <Button 
-                                        Content="Удалить" 
+                                        Content="Редактировать" 
                                         Grid.Column="1"
                                         Name="UpdateIncomeTypeButton" 
-                                        Command="{Binding UpdateIncomeSourceCommand}"/>
+                                        Command="{Binding DataContext.UpdateIncomeSourceCommand, RelativeSource={RelativeSource FindAncestor, AncestorType=ItemsControl}}"
+                                        CommandParameter="{Binding}"/>
                                             <Button 
                                         Content="Удалить" 
-                                        Grid.Column="1"
+                                        Grid.Column="2"
                                         Name="DeleteIncomeTypeButton" 
-                                        Command="{Binding DeleteIncomeSourceCommand}"/>
+                                        Command="{Binding DataContext.DeleteIncomeSourceCommand, RelativeSource={RelativeSource FindAncestor, AncestorType=ItemsControl}}"
+                                        CommandParameter="{Binding}"/>
                                         </Grid>
                                     </Border>
                                 </DataTemplate>
@@ -447,12 +458,14 @@
                                         Grid.Column="1"
                                         Content="Редактировать" 
                                         Name="UpdatePayTypeButton"
-                                        Command="{Binding UpdatePaymentTypeComman}"/>
+                                        Command="{Binding DataContext.UpdatePaymentTypeCommand, RelativeSource={RelativeSource FindAncestor, AncestorType=ItemsControl}}"
+                                        CommandParameter="{Binding}"/>
                                             <Button 
                                         Grid.Column="2"
                                         Content="Удалить" 
                                         Name="DeletePayTypeButton"
-                                        Command="{Binding DeletePaymentTypeComman}"/>
+                                        Command="{Binding DataContext.DeletePaymentTypeCommand, RelativeSource={RelativeSource FindAncestor, AncestorType=ItemsControl}}"
+                                        CommandParameter="{Binding}"/>
                                         </Grid>
                                     </Border>
                                 </DataTemplate>
@@ -463,7 +476,7 @@
                     Grid.Row="1" 
                     Content="Добавить" 
                     Name="CreatePayTypeButton" 
-                    Command="{Binding DeletePaymentTypeComman}"/>
+                    Command="{Binding AddPaymentTypeCommand}"/>
                 </Grid>
             </TabItem>
         </TabControl>

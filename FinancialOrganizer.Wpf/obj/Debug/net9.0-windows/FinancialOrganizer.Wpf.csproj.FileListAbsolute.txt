@@ -126,3 +126,5 @@ C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Wpf\obj\Debug\net9.
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Wpf\obj\Debug\net9.0-windows\FinancialOrganizer.Wpf.genruntimeconfig.cache
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Wpf\obj\Debug\net9.0-windows\ref\FinancialOrganizer.Wpf.dll
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Wpf\obj\Debug\net9.0-windows\FinancialOrganizer.Wpf.sourcelink.json
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Wpf\obj\Debug\net9.0-windows\Windows\DialogWindows\IncomeSourceDialogWindow.g.cs
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Wpf\obj\Debug\net9.0-windows\Windows\DialogWindows\IncomeSourceDialogWindow.baml

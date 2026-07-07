@@ -1,0 +1,65 @@
+﻿<Window x:Class="FinancialOrganizer.Wpf.Windows.DialogWindows.IncomeSourceDialogWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FinancialOrganizer.Wpf.Windows.DialogWindows"
+        mc:Ignorable="d"
+        Title="IncomeSourceDialogWindow"
+        ResizeMode="CanMinimize"
+        Height="350" Width="600">
+    <Grid>
+        <Grid Style="{StaticResource DataWindowOuterGrid}">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid Grid.Row="0" Style="{StaticResource DataWindowInnerGrid}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0"  Text="Описание:" Style="{StaticResource DataWindowTextBlock}"/>
+                <TextBox 
+                Grid.Column="1" 
+                x:Name="AddressTextBox"
+                Style="{StaticResource DataWindowDescriptionTextBox}"
+                Height="100"
+                Text="{Binding IncomeSourceDescription, UpdateSourceTrigger=PropertyChanged}"/>
+            </Grid>
+            <Grid Grid.Row="1" Style="{StaticResource DataWindowInnerGrid}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" 
+                Text="Организация:" 
+                Style="{StaticResource DataWindowTextBlock}"/>
+                <ComboBox
+                Grid.Column="1" 
+                Name="OrganizationCombo" 
+                Style="{StaticResource DataWindowComboBox}"
+                ItemsSource="{Binding Organizations}"
+                SelectedItem="{Binding SelectedOrganization, UpdateSourceTrigger=PropertyChanged}" />
+            </Grid>
+            <Grid Grid.Row="4" Style="{StaticResource DataWindowInnerGrid}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <Button 
+                Grid.Column="0" 
+                x:Name="AcceptButton" 
+                Content="Сохранить" 
+                Command="{Binding AcceptCommand}"/>
+                <Button 
+                Grid.Column="1" 
+                x:Name="DenyButton" 
+                Content="Отменить"
+                Command="{Binding DenyCommand}"/>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>

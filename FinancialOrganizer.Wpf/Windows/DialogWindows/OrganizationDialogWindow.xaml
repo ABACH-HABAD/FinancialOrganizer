@@ -5,7 +5,8 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:FinancialOrganizer.Wpf.Windows.DialogWindows"
         mc:Ignorable="d"
-        Title="Редактирование организации" Height="350" Width="600">
+        Title="Редактирование организации" 
+        Height="350" Width="600">
     <Grid>
         <Grid Style="{StaticResource DataWindowOuterGrid}">
             <Grid.RowDefinitions>

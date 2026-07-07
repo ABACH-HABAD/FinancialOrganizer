@@ -1,9 +1,10 @@
-﻿using FinancialOrganizer.Core.Abstractions;
-using FinancialOrganizer.Core.Exceptions;
-using FinancialOrganizer.Core.Models;
-using FinancialOrganizer.Application.Abstractions.Services;
+﻿using FinancialOrganizer.Application.Abstractions.Services;
 using FinancialOrganizer.Application.Services.Results;
 using FinancialOrganizer.Application.Services.Validation;
+using FinancialOrganizer.Core.Abstractions;
+using FinancialOrganizer.Core.Exceptions;
+using FinancialOrganizer.Core.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace FinancialOrganizer.Application.Services.DataServices;
 
@@ -53,7 +54,6 @@ public class RegionService(IValidator<RegionModel> validator, IRegionRepository 
             List<RegionModel> regions = await _regionRepository.GetAllAsync(cancellationToken);
 
             return DataResult<List<RegionModel>>.Success(regions);
-
         }
         catch (Exception ex)
         {
@@ -76,6 +76,10 @@ public class RegionService(IValidator<RegionModel> validator, IRegionRepository 
             await _regionRepository.AddRegionAsync(region.Name, cancellationToken);
             return ServiceResult.Success();
 
+        }
+        catch (DbUpdateException)
+        {
+            return ServiceResult.Failure("Не удалось создать регион");
         }
         catch (Exception ex)
         {

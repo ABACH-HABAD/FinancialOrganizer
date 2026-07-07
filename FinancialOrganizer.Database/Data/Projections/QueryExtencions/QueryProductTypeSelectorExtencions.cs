@@ -4,10 +4,10 @@ using FinancialOrganizer.Database.Data.Projections.Selectors;
 
 namespace FinancialOrganizer.Database.Data.Projections.QueryExtencions;
 
-internal static class QueryProductExtencions
+internal static class QueryProductTypeSelectorExtencions
 {
-    public static IQueryable<ProductModel> ToProductModels(this IQueryable<ProductEntity> query)
+    public static IQueryable<ProductTypeModel> ToProdcutModels(this IQueryable<ProductTypeEntity> query)
     {
-        return query.Select(ProductSelector.ToProductModel);
+        return query.Select(ProductTypeSelector.ToProductTypeModel);
     }
 }

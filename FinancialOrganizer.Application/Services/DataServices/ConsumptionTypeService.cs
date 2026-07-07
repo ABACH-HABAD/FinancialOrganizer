@@ -4,6 +4,7 @@ using FinancialOrganizer.Core.Models;
 using FinancialOrganizer.Application.Abstractions.Services;
 using FinancialOrganizer.Application.Services.Results;
 using FinancialOrganizer.Application.Services.Validation;
+using Microsoft.EntityFrameworkCore;
 
 namespace FinancialOrganizer.Application.Services.DataServices;
 
@@ -50,6 +51,10 @@ public class ConsumptionTypeService(IValidator<ConsumptionTypeModel> validator, 
 
             await _consumptionTypeRepository.AddConsumptionTypeAsync(consumptionType, cancellationToken);
             return ServiceResult.Success();
+        }
+        catch (DbUpdateException)
+        {
+            return ServiceResult.Failure("Не удалось создать тип расходов");
         }
         catch (Exception ex)
         {

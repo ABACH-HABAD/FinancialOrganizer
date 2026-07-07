@@ -9,5 +9,5 @@ public interface IDataRequirableViewModel<T> where T : BaseModel
 
 public interface IDataRequirableViewModel
 {
-    public void LoadData(object[] requredData);
+    public void LoadData(params object[] requredData);
 }

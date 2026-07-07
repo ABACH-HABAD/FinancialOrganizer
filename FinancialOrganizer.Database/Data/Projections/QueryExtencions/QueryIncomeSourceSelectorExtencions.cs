@@ -4,10 +4,10 @@ using FinancialOrganizer.Database.Data.Projections.Selectors;
 
 namespace FinancialOrganizer.Database.Data.Projections.QueryExtencions;
 
-internal static class QueryProductTypeExtencions
+internal static class QueryIncomeSourceSelectorExtencions
 {
-    public static IQueryable<ProductTypeModel> ToProdcutModels(this IQueryable<ProductTypeEntity> query)
+    public static IQueryable<IncomeSourceModel> ToIncomeSourceModel(this IQueryable<IncomeSourceEntity> query)
     {
-        return query.Select(ProductTypeSelector.ToProductTypeModel);
+        return query.Select(IncomeSourceSelector.ToIncomeSourceModel);
     }
 }

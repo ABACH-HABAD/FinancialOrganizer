@@ -17,6 +17,7 @@ public class MainViewModel : BaseDataViewModel
     public ObservableCollection<RegionModel> Regions { get; } = [];
     public ObservableCollection<OrganizationModel> Organizations { get; } = [];
     public ObservableCollection<StoreModel> Stores { get; } = [];
+    public ObservableCollection<IncomeSourceModel> IncomeSources { get; } = [];
     public ObservableCollection<PaymentTypeModel> PaymentTypes { get; } = [];
 
     //ConsumptionType
@@ -225,16 +226,6 @@ public class MainViewModel : BaseDataViewModel
     }
 
     //Organization
-    private OrganizationModel _selectedOrganization = null!;
-    public OrganizationModel SelectedOrganization
-    {
-        get => _selectedOrganization;
-        set
-        {
-            ChangeProperty(ref _selectedOrganization, value);
-        }
-    }
-
     private bool _isAddingOrganization;
     public bool IsAddingOrganization
     {
@@ -265,17 +256,38 @@ public class MainViewModel : BaseDataViewModel
         }
     }
 
-    //PaymentType
-    private PaymentTypeModel _selectedPaymentType = null!;
-    public PaymentTypeModel SelectedPaymentType
+    //IncomeSource
+    private bool _isAddingIncomeSource;
+    public bool IsAddingIncomeSource
     {
-        get => _selectedPaymentType;
+        get => _isAddingIncomeSource;
         set
         {
-            ChangeProperty(ref _selectedPaymentType, value);
+            ChangeProperty(ref _isAddingIncomeSource, value);
         }
     }
 
+    private bool _isUpdatingIncomeSource;
+    public bool IsUpdatingIncomeSource
+    {
+        get => _isUpdatingIncomeSource;
+        set
+        {
+            ChangeProperty(ref _isUpdatingIncomeSource, value);
+        }
+    }
+
+    private bool _isDeletingIncomeSource;
+    public bool IsDeletingIncomeSource
+    {
+        get => _isDeletingIncomeSource;
+        set
+        {
+            ChangeProperty(ref _isDeletingIncomeSource, value);
+        }
+    }
+
+    //PaymentType
     private bool _isAddingPaymentType;
     public bool IsAddingPaymentType
     {
@@ -313,6 +325,7 @@ public class MainViewModel : BaseDataViewModel
     public ICommand LoadRegionsCommand { get; }
     public ICommand LoadOrganizationsCommand { get; }
     public ICommand LoadStoresCommand { get; }
+    public ICommand LoadIncomeSourcesCommand { get; }
     public ICommand LoadPaymentTypesCommand { get; }
 
     //ConsumptionType
@@ -345,6 +358,11 @@ public class MainViewModel : BaseDataViewModel
     public ICommand UpdateStoreCommand { get; }
     public ICommand DeleteStoreCommand { get; }
 
+    //IncomeSource
+    public ICommand AddIncomeSourceCommand { get; }
+    public ICommand UpdateIncomeSourceCommand { get; }
+    public ICommand DeleteIncomeSourceCommand { get; }
+
     //PaymentType
     public ICommand AddPaymentTypeCommand { get; }
     public ICommand UpdatePaymentTypeCommand { get; }
@@ -371,6 +389,7 @@ public class MainViewModel : BaseDataViewModel
         LoadRegionsCommand = new AsyncRelayCommand(LoadRegionsAsync);
         LoadOrganizationsCommand = new AsyncRelayCommand(LoadOrganizationAsync);
         LoadStoresCommand = new AsyncRelayCommand(LoadStoresAllAsync);
+        LoadIncomeSourcesCommand = new AsyncRelayCommand(LoadIncomeSourcesAsync);
         LoadPaymentTypesCommand = new AsyncRelayCommand(LoadPayTypesAsync);
 
         AddConsumptionTypeCommand = new AsyncRelayCommand(AddConsumptionTypeAsync, CanAddConsumptionType);
@@ -393,9 +412,13 @@ public class MainViewModel : BaseDataViewModel
         UpdateOrganizationCommand = new AsyncRelayCommand<OrganizationModel>(UpdateOrganizationAsync, CanUpdateOrganization);
         DeleteOrganizationCommand = new AsyncRelayCommand<OrganizationModel>(DeleteOrganizationAsync, CanDeleteOrganization);
 
-        AddStoreCommand = new AsyncRelayCommand(AddStoreAsync);
+        AddStoreCommand = new AsyncRelayCommand(AddStoreAsync, CanAddStore);
         UpdateStoreCommand = new AsyncRelayCommand<StoreModel>(UpdateStoreAsync, CanUpdateStore);
         DeleteStoreCommand = new AsyncRelayCommand<StoreModel>(DeleteStoreAsync, CanDeleteStore);
+
+        AddIncomeSourceCommand = new AsyncRelayCommand(AddIncomeSourceAsync, CanAddIncomeSource);
+        UpdateIncomeSourceCommand = new AsyncRelayCommand<IncomeSourceModel>(UpdateIncomeSourceAsync, CanUpdateIncomeSource);
+        DeleteIncomeSourceCommand = new AsyncRelayCommand<IncomeSourceModel>(DeleteIncomeSourceAsync, CanDeleteIncomeSource);
 
         AddPaymentTypeCommand = new AsyncRelayCommand(AddPayTypeAsync, CanAddPaymentType);
         UpdatePaymentTypeCommand = new AsyncRelayCommand<PaymentTypeModel>(UpdatePaymentTypeAsync, CanUpdatePaymentType);
@@ -408,10 +431,9 @@ public class MainViewModel : BaseDataViewModel
         LoadRegionsCommand.Execute(null);
         LoadOrganizationsCommand.Execute(null);
         LoadStoresCommand.Execute(null);
+        LoadIncomeSourcesCommand.Execute(null);
         LoadPaymentTypesCommand.Execute(null);
     }
-
-
 
     //Транзакции
 
@@ -689,6 +711,50 @@ public class MainViewModel : BaseDataViewModel
         IsDeletingStore = false;
     }
 
+    //Источники дохода
+    private async Task LoadIncomeSourcesAsync()
+    {
+        await LoadDataAsync<IIncomeSorcesService, IncomeSourceModel>(new LoadDataRequest<IncomeSourceModel>(IncomeSources));
+    }
+
+    private async Task AddIncomeSourceAsync()
+    {
+        IsAddingPaymentType = true;
+        await AddDataAsync<IIncomeSorcesService, IncomeSourceDialogViewModel, IncomeSourceModel>(new CreateDataRequest
+        (
+            DialogTitle: "Добавление источника дохода",
+            DataReloadCommand: LoadIncomeSourcesCommand,
+            RequredData: [Organizations]
+        ));
+        IsAddingPaymentType = false;
+    }
+
+    private async Task UpdateIncomeSourceAsync(IncomeSourceModel incomeSource)
+    {
+        IsUpdatingPaymentType = true;
+        await UpdateDataAsync<IIncomeSorcesService, IncomeSourceDialogViewModel, IncomeSourceModel>(new UpdateDataRequest<IncomeSourceModel>
+        (
+            DialogTitle: $"Редактирование источника дохода {incomeSource.FullName}",
+            Data: incomeSource,
+            DataReloadCommand: LoadIncomeSourcesCommand,
+            RequredData: [Organizations]
+        ));
+        IsUpdatingPaymentType = false;
+    }
+
+    private async Task DeleteIncomeSourceAsync(IncomeSourceModel incomeSource)
+    {
+        IsDeletingPaymentType = true;
+        await DeleteDataAsync<IIncomeSorcesService, IncomeSourceModel>(new DeleteDataRequest<IncomeSourceModel>
+        (
+            Title: $"Удаление источника дохожа {incomeSource.FullName}",
+            Message: $"Вы уверены, что хотите удалить источник дохода {incomeSource.FullName}?",
+            Data: incomeSource,
+            DataReloadCommand: LoadIncomeSourcesCommand
+        ));
+        IsDeletingPaymentType = false;
+    }
+
     //Типы оплаты
     private async Task LoadPayTypesAsync()
     {
@@ -748,14 +814,18 @@ public class MainViewModel : BaseDataViewModel
     private bool CanDeleteOrganization(OrganizationModel parametr) => !IsDeletingOrganization;
 
     private bool CanAddRegion() => !IsAddingRegion;
-    private bool CanUpdateRegion(RegionModel parametr) => !IsUpdatingRegion;
-    private bool CanDeleteRegion(RegionModel parametr) => !IsDeletingRegion;
+    private bool CanUpdateRegion(RegionModel parametr) => !IsUpdatingRegion && parametr.Id != 1;
+    private bool CanDeleteRegion(RegionModel parametr) => !IsDeletingRegion && parametr.Id != 1;
 
     private bool CanAddStore() => !IsAddingStore;
     private bool CanUpdateStore(StoreModel parametr) => !IsUpdatingStore;
     private bool CanDeleteStore(StoreModel parametr) => !IsDeletingStore;
 
+    private bool CanAddIncomeSource() => !IsAddingIncomeSource;
+    private bool CanUpdateIncomeSource(IncomeSourceModel parametr) => !IsUpdatingIncomeSource;
+    private bool CanDeleteIncomeSource(IncomeSourceModel parametr) => !IsDeletingIncomeSource;
+
     private bool CanAddPaymentType() => !IsAddingPaymentType;
-    private bool CanUpdatePaymentType(PaymentTypeModel parametr) => !IsUpdatingPaymentType;
-    private bool CanDeletePaymentType(PaymentTypeModel parametr) => !IsDeletingPaymentType;
+    private bool CanUpdatePaymentType(PaymentTypeModel parametr) => !IsUpdatingPaymentType && parametr.Id != 1;
+    private bool CanDeletePaymentType(PaymentTypeModel parametr) => !IsDeletingPaymentType && parametr.Id != 1;
 }

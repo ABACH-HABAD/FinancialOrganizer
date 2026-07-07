@@ -29,6 +29,7 @@ public static class DependecyEnjectionExtencions
         services.AddScoped<IRegionRepository, RegionRepository>();
         services.AddScoped<IOrganizationRepository, OrganizationRepository>();
         services.AddScoped<IStoreRepository, StoreRepository>();
+        services.AddScoped<IIncomeSourcesRepository, IncomeSourcesRepository>();
         services.AddScoped<IPaymentTypeRepository, PaymentTypeRepository>();
 
         return services;
@@ -43,6 +44,7 @@ public static class DependecyEnjectionExtencions
         services.AddScoped<IValidator<RegionModel>, RegionValidator>();
         services.AddScoped<IValidator<OrganizationModel>, OrganizationValidator>();
         services.AddScoped<IValidator<StoreModel>, StoreValidator>();
+        services.AddScoped<IValidator<IncomeSourceModel>, IncomeSourceValidator>();
         services.AddScoped<IValidator<PaymentTypeModel>, PaymentTypeValidator>();
 
         services.AddScoped<IConsumptionTypeService, ConsumptionTypeService>();
@@ -52,6 +54,7 @@ public static class DependecyEnjectionExtencions
         services.AddScoped<IRegionService, RegionService>();
         services.AddScoped<IOrganizationService, OrganizationService>();
         services.AddScoped<IStoreService, StoreService>();
+        services.AddScoped<IIncomeSorcesService, IncomeSorcesService>();
         services.AddScoped<IPaymentTypeService, PaymentTypeService>();
 
         return services;
@@ -67,6 +70,7 @@ public static class DependecyEnjectionExtencions
         services.AddTransient<StoreDialogViewModel>();
         services.AddTransient<ProductCategoryDialogViewModel>();
         services.AddTransient<ProductTypeDialogViewModel>();
+        services.AddTransient<IncomeSourceDialogViewModel>();
         services.AddTransient<PaymentTypeDialogViewModel>();
 
         return services;
@@ -82,6 +86,7 @@ public static class DependecyEnjectionExtencions
         services.AddTransient<StoreDialogWindow>();
         services.AddTransient<ProductCategoryDialogWindow>();
         services.AddTransient<ProductTypeDialogWindow>();
+        services.AddTransient<IncomeSourceDialogWindow>();
         services.AddTransient<PaymentTypeDialogWindow>();
 
         return services;

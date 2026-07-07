@@ -5,6 +5,9 @@
     <Compile Update="Windows\DialogWindows\ConsumptionTypeDialogWindow.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Update="Windows\DialogWindows\IncomeSourceDialogWindow.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Update="Windows\DialogWindows\PaymentTypeDialogWindow.xaml.cs">
       <SubType>Code</SubType>
     </Compile>

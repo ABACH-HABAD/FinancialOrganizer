@@ -112,7 +112,7 @@ IDataRequirableViewModel<OrganizationModel>
         }
     }
 
-    public void LoadData(object[] requredData)
+    public void LoadData(params object[] requredData)
     {
         foreach (object item in requredData)
         {

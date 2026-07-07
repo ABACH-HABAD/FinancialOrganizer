@@ -4,7 +4,7 @@ using FinancialOrganizer.Database.Data.Projections.QueryExtencions;
 
 namespace FinancialOrganizer.Database.Data.Projections.QueryExtencions;
 
-internal static class QueryProductCategoryExtencions
+internal static class QueryProductCategorySelectorExtencions
 {
     public static IQueryable<ProductCategoryModel> ToProductCategoryModel(this IQueryable<ProductCategoryEntity> query)
     {
