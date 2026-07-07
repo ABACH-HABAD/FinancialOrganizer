@@ -53,4 +53,23 @@ public class ApplicationContext(DataBaseConnectionString dataBaseConnectionStrin
     {
         await Database.EnsureCreatedAsync();
     }
+
+    /// <summary>
+    /// НЕ используйте это без причины! Данный метод создавался в первую очередь для принудительной отчисткии тестовой БД.
+    /// </summary>
+    /// <returns></returns>
+    internal async Task ForceCleanAsync()
+    {
+        await Incomes.ExecuteDeleteAsync();
+        await Consumptions.ExecuteDeleteAsync();
+        await IncomeSources.ExecuteDeleteAsync();
+        await ConsumptionTypes.ExecuteDeleteAsync();
+        await Products.ExecuteDeleteAsync();
+        await ProductTypes.ExecuteDeleteAsync();
+        await ProductCategories.ExecuteDeleteAsync();
+        await PaymentTypes.ExecuteDeleteAsync();
+        await Stores.ExecuteDeleteAsync();
+        await Regions.ExecuteDeleteAsync();
+        await Organizations.ExecuteDeleteAsync();
+    }
 }

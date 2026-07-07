@@ -4,6 +4,7 @@ using FinancialOrganizer.Core.Models;
 using FinancialOrganizer.Application.Abstractions.Services;
 using FinancialOrganizer.Application.Services.Results;
 using FinancialOrganizer.Application.Services.Validation;
+using Microsoft.EntityFrameworkCore;
 
 namespace FinancialOrganizer.Application.Services.DataServices;
 
@@ -93,6 +94,10 @@ public class StoreService(IValidator<StoreModel> validator, IStoreRepository sto
             await _storeRepository.AddStoreAsync(storeModel, cancellationToken);
             return ServiceResult.Success();
         }
+        catch (DbUpdateException)
+        {
+            return ServiceResult.Failure("Не удалось добавить магазин");
+        }
         catch (Exception ex)
         {
             return ServiceResult.Failure(ex.Message);
@@ -109,6 +114,10 @@ public class StoreService(IValidator<StoreModel> validator, IStoreRepository sto
             await _storeRepository.UpdateStoreAsync(storeModel, cancellationToken);
             return ServiceResult.Success();
 
+        }
+        catch (DbUpdateException)
+        {
+            return ServiceResult.Failure("Неудалось обновить данные");
         }
         catch (InvalidOperationException)
         {
@@ -128,7 +137,7 @@ public class StoreService(IValidator<StoreModel> validator, IStoreRepository sto
             return ServiceResult.Success();
 
         }
-        catch(DeleteOperationException)
+        catch (DeleteOperationException)
         {
             return ServiceResult.Failure("Невозможно удалить!");
         }

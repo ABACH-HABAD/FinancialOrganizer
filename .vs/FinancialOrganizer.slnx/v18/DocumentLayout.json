@@ -3,12 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.test\\repositorytests\\regiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|solutionrelative:financialorganizer.test\\repositorytests\\regiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.test\\repositorytests\\storetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|solutionrelative:financialorganizer.test\\repositorytests\\storetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.database\\data\\seeddataextencions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|solutionrelative:financialorganizer.database\\data\\seeddataextencions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.database\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|solutionrelative:financialorganizer.database\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.database\\financialorganizer.database.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|solutionrelative:financialorganizer.database\\financialorganizer.database.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.test\\servicestests\\storetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|solutionrelative:financialorganizer.test\\servicestests\\storetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.test\\servicestests\\consumptiontypetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|solutionrelative:financialorganizer.test\\servicestests\\consumptiontypetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.test\\servicestests\\basedataservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|solutionrelative:financialorganizer.test\\servicestests\\basedataservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FABBDDFE-8014-F00E-92D1-6DD799A4A983}|FinancialOrganizer.Application\\FinancialOrganizer.Application.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.application\\services\\dataservices\\storeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FABBDDFE-8014-F00E-92D1-6DD799A4A983}|FinancialOrganizer.Application\\FinancialOrganizer.Application.csproj|solutionrelative:financialorganizer.application\\services\\dataservices\\storeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.test\\servicestests\\producttypetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -39,10 +67,6 @@
       "RelativeMoniker": "D:0:0:{FABBDDFE-8014-F00E-92D1-6DD799A4A983}|FinancialOrganizer.Application\\FinancialOrganizer.Application.csproj|solutionrelative:financialorganizer.application\\services\\dataservices\\paymenttypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.test\\repositorytests\\storetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|solutionrelative:financialorganizer.test\\repositorytests\\storetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{FABBDDFE-8014-F00E-92D1-6DD799A4A983}|FinancialOrganizer.Application\\FinancialOrganizer.Application.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.application\\services\\dataservices\\producttypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FABBDDFE-8014-F00E-92D1-6DD799A4A983}|FinancialOrganizer.Application\\FinancialOrganizer.Application.csproj|solutionrelative:financialorganizer.application\\services\\dataservices\\producttypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -59,20 +83,12 @@
       "RelativeMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|solutionrelative:financialorganizer.database\\repository\\consumptiontyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.test\\servicestests\\consumptiontypetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|solutionrelative:financialorganizer.test\\servicestests\\consumptiontypetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{FABBDDFE-8014-F00E-92D1-6DD799A4A983}|FinancialOrganizer.Application\\FinancialOrganizer.Application.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.application\\services\\dataservices\\consumptiontypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FABBDDFE-8014-F00E-92D1-6DD799A4A983}|FinancialOrganizer.Application\\FinancialOrganizer.Application.csproj|solutionrelative:financialorganizer.application\\services\\dataservices\\consumptiontypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E3C1EF82-58E8-E8D9-293C-24F492A6D062}|FinancialOrganizer.Wpf\\FinancialOrganizer.Wpf.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.wpf\\classes\\services\\windowviewmodeviewmapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E3C1EF82-58E8-E8D9-293C-24F492A6D062}|FinancialOrganizer.Wpf\\FinancialOrganizer.Wpf.csproj|solutionrelative:financialorganizer.wpf\\classes\\services\\windowviewmodeviewmapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FABBDDFE-8014-F00E-92D1-6DD799A4A983}|FinancialOrganizer.Application\\FinancialOrganizer.Application.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.application\\services\\dataservices\\storeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FABBDDFE-8014-F00E-92D1-6DD799A4A983}|FinancialOrganizer.Application\\FinancialOrganizer.Application.csproj|solutionrelative:financialorganizer.application\\services\\dataservices\\storeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FABBDDFE-8014-F00E-92D1-6DD799A4A983}|FinancialOrganizer.Application\\FinancialOrganizer.Application.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.application\\services\\dataservices\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -99,24 +115,12 @@
       "RelativeMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|solutionrelative:financialorganizer.database\\repository\\regionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.test\\repositorytests\\regiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8746EF3D-5797-462B-BFB6-BE9B018F5423}|FinancialOrganizer.Test\\FinancialOrganizer.Test.csproj|solutionrelative:financialorganizer.test\\repositorytests\\regiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.database\\repository\\organizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|solutionrelative:financialorganizer.database\\repository\\organizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.database\\data\\seeddataextencions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|solutionrelative:financialorganizer.database\\data\\seeddataextencions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C9FF5DBB-6901-E62E-26CD-AFCF6FA34245}|FinancialOrganizer.Core\\FinancialOrganizer.Core.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.core\\models\\storemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C9FF5DBB-6901-E62E-26CD-AFCF6FA34245}|FinancialOrganizer.Core\\FinancialOrganizer.Core.csproj|solutionrelative:financialorganizer.core\\models\\storemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.database\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|solutionrelative:financialorganizer.database\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E3C1EF82-58E8-E8D9-293C-24F492A6D062}|FinancialOrganizer.Wpf\\FinancialOrganizer.Wpf.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.wpf\\classes\\dependecyenjectionextencions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -129,10 +133,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.database\\data\\configurations\\organizationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|solutionrelative:financialorganizer.database\\data\\configurations\\organizationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|c:\\users\\peter\\desktop\\financialorganizer\\financialorganizer.database\\financialorganizer.database.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{5DBB858C-89BD-0D44-888D-C608E005F74F}|FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj|solutionrelative:financialorganizer.database\\financialorganizer.database.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\peter\\Desktop\\FinancialOrganizer\\TestProject\\RepositoryTests\\PaymentTypeTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -162,7 +162,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -174,343 +174,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "StoreTests.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\StoreTests.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\StoreTests.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\StoreTests.cs",
-              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\StoreTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T15:54:38.4Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "PaymentTypeTests.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\PaymentTypeTests.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\PaymentTypeTests.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\PaymentTypeTests.cs",
-              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\PaymentTypeTests.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAqwCkAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T14:35:02.255Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "RegionTests.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\RegionTests.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\RegionTests.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\RegionTests.cs",
-              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\RegionTests.cs",
-              "ViewState": "AgIAAMoBAAAAAAAAAAAAANABAABJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T07:26:47.081Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ProductTypeTests.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\ProductTypeTests.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\ProductTypeTests.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\ProductTypeTests.cs",
-              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\ProductTypeTests.cs",
-              "ViewState": "AgIAADMAAAAAAAAAAAAowEgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T15:11:24.216Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ProductCategoryTests.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\ProductCategoryTests.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\ProductCategoryTests.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\ProductCategoryTests.cs",
-              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\ProductCategoryTests.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAA9wC4AAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T14:33:25.357Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "BaseDataServiceTests.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\BaseDataServiceTests.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\BaseDataServiceTests.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\BaseDataServiceTests.cs",
-              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\BaseDataServiceTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBgAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T07:34:15.926Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "OrganizationTests.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\OrganizationTests.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\OrganizationTests.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\OrganizationTests.cs",
-              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\OrganizationTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABLAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T16:00:18.169Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "RegionService.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\RegionService.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\RegionService.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\RegionService.cs",
-              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\RegionService.cs",
-              "ViewState": "AgIAAGoAAAAAAAAAAAAqwHMAAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T13:34:49.209Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "PaymentTypeService.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\PaymentTypeService.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\PaymentTypeService.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\PaymentTypeService.cs",
-              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\PaymentTypeService.cs",
-              "ViewState": "AgIAAE8AAAAAAAAAAAAAAFkAAABtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T14:47:22.916Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ProductTypeService.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ProductTypeService.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\ProductTypeService.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ProductTypeService.cs",
-              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\ProductTypeService.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAgwDcAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T14:47:42.503Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "ConsumptionTypeTests.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\RepositoryTests\\ConsumptionTypeTests.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\RepositoryTests\\ConsumptionTypeTests.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\RepositoryTests\\ConsumptionTypeTests.cs",
-              "RelativeToolTip": "FinancialOrganizer.Test\\RepositoryTests\\ConsumptionTypeTests.cs",
-              "ViewState": "AgIAAJwAAAAAAAAAAAAvwL0AAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T15:04:29.542Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
               "Title": "StoreTests.cs",
               "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\RepositoryTests\\StoreTests.cs",
               "RelativeDocumentMoniker": "FinancialOrganizer.Test\\RepositoryTests\\StoreTests.cs",
               "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\RepositoryTests\\StoreTests.cs",
               "RelativeToolTip": "FinancialOrganizer.Test\\RepositoryTests\\StoreTests.cs",
-              "ViewState": "AgIAAGEAAAAAAAAAAAAuwJMAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUHAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-05T07:51:32.165Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ProductTypeTests.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\RepositoryTests\\ProductTypeTests.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\RepositoryTests\\ProductTypeTests.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\RepositoryTests\\ProductTypeTests.cs",
-              "RelativeToolTip": "FinancialOrganizer.Test\\RepositoryTests\\ProductTypeTests.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T15:13:55.415Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ConsumptionTypeTests.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\ConsumptionTypeTests.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\ConsumptionTypeTests.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\ConsumptionTypeTests.cs",
-              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\ConsumptionTypeTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T14:24:26.829Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "ConsumptionTypeService.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ConsumptionTypeService.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\ConsumptionTypeService.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ConsumptionTypeService.cs",
-              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\ConsumptionTypeService.cs",
-              "ViewState": "AgIAAE8AAAAAAAAAAAAkwGcAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T14:46:41.219Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "ConsumptionTypeRepository.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Repository\\ConsumptionTypeRepository.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Database\\Repository\\ConsumptionTypeRepository.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Repository\\ConsumptionTypeRepository.cs",
-              "RelativeToolTip": "FinancialOrganizer.Database\\Repository\\ConsumptionTypeRepository.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAIAwwDMAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T14:57:21.321Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 8,
               "Title": "StoreService.cs",
               "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\StoreService.cs",
               "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\StoreService.cs",
               "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\StoreService.cs",
               "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\StoreService.cs",
-              "ViewState": "AgIAAHEAAAAAAAAAAAAAwHMAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-06T14:48:03.908Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "WindowViewModeViewMapService.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Wpf\\Classes\\Services\\WindowViewModeViewMapService.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Wpf\\Classes\\Services\\WindowViewModeViewMapService.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Wpf\\Classes\\Services\\WindowViewModeViewMapService.cs",
-              "RelativeToolTip": "FinancialOrganizer.Wpf\\Classes\\Services\\WindowViewModeViewMapService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "StoreTests.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\StoreTests.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\StoreTests.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\StoreTests.cs",
+              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\StoreTests.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAApwBwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T14:50:42.9Z",
+              "WhenOpened": "2026-07-06T15:54:38.4Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "ProductService.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ProductService.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\ProductService.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ProductService.cs",
-              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\ProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T14:47:41.271Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ProductCategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ProductCategoryService.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\ProductCategoryService.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ProductCategoryService.cs",
-              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\ProductCategoryService.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAowE8AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T14:42:22.291Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "OrganizationService.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\OrganizationService.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\OrganizationService.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\OrganizationService.cs",
-              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\OrganizationService.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAowEgAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T14:47:10.435Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "IncomeTypeService.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\IncomeTypeService.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\IncomeTypeService.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\IncomeTypeService.cs",
-              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\IncomeTypeService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T14:47:09.658Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "IncomeService.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\IncomeService.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\IncomeService.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\IncomeService.cs",
-              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\IncomeService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T14:47:08.398Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "RegionRepository.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Repository\\RegionRepository.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Database\\Repository\\RegionRepository.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Repository\\RegionRepository.cs",
-              "RelativeToolTip": "FinancialOrganizer.Database\\Repository\\RegionRepository.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAiwCsAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-05T07:12:53.682Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "DependecyEnjectionExtencions.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Wpf\\Classes\\DependecyEnjectionExtencions.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Wpf\\Classes\\DependecyEnjectionExtencions.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Wpf\\Classes\\DependecyEnjectionExtencions.cs",
-              "RelativeToolTip": "FinancialOrganizer.Wpf\\Classes\\DependecyEnjectionExtencions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABTAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-02T15:59:45.212Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "OrganizationRepository.cs",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Repository\\OrganizationRepository.cs",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Database\\Repository\\OrganizationRepository.cs",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Repository\\OrganizationRepository.cs",
-              "RelativeToolTip": "FinancialOrganizer.Database\\Repository\\OrganizationRepository.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAADwvzEAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-05T07:13:17.903Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 0,
               "Title": "RegionTests.cs",
               "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\RepositoryTests\\RegionTests.cs",
               "RelativeDocumentMoniker": "FinancialOrganizer.Test\\RepositoryTests\\RegionTests.cs",
@@ -523,19 +226,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 6,
+              "Title": "ConsumptionTypeTests.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\ConsumptionTypeTests.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\ConsumptionTypeTests.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\ConsumptionTypeTests.cs",
+              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\ConsumptionTypeTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:24:26.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "ApplicationContext.cs",
               "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Data\\ApplicationContext.cs",
               "RelativeDocumentMoniker": "FinancialOrganizer.Database\\Data\\ApplicationContext.cs",
               "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Data\\ApplicationContext.cs",
               "RelativeToolTip": "FinancialOrganizer.Database\\Data\\ApplicationContext.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAxwBgAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAADAAAAAAAAAAAADwvz4AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-02T16:14:37.298Z"
+              "WhenOpened": "2026-07-02T16:14:37.298Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 2,
               "Title": "SeedDataExtencions.cs",
               "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Data\\SeedDataExtencions.cs",
               "RelativeDocumentMoniker": "FinancialOrganizer.Database\\Data\\SeedDataExtencions.cs",
@@ -543,11 +260,311 @@
               "RelativeToolTip": "FinancialOrganizer.Database\\Data\\SeedDataExtencions.cs",
               "ViewState": "AgIAABMAAAAAAAAAAAAqwBgAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-05T07:38:33.803Z"
+              "WhenOpened": "2026-07-05T07:38:33.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BaseDataServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\BaseDataServiceTests.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\BaseDataServiceTests.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\BaseDataServiceTests.cs",
+              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\BaseDataServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T07:34:15.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FinancialOrganizer.Database",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj",
+              "RelativeToolTip": "FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-07T08:01:47.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductTypeTests.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\ProductTypeTests.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\ProductTypeTests.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\ProductTypeTests.cs",
+              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\ProductTypeTests.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T15:11:24.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegionService.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\RegionService.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\RegionService.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\RegionService.cs",
+              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\RegionService.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAqwHMAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T13:34:49.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrganizationTests.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\OrganizationTests.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\OrganizationTests.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\OrganizationTests.cs",
+              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\OrganizationTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T16:00:18.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductCategoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\ProductCategoryTests.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\ProductCategoryTests.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\ProductCategoryTests.cs",
+              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\ProductCategoryTests.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA9wC4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:33:25.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegionTests.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\RegionTests.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\RegionTests.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\RegionTests.cs",
+              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\RegionTests.cs",
+              "ViewState": "AgIAAMoBAAAAAAAAAAAAANABAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T07:26:47.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PaymentTypeTests.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\PaymentTypeTests.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\ServicesTests\\PaymentTypeTests.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\ServicesTests\\PaymentTypeTests.cs",
+              "RelativeToolTip": "FinancialOrganizer.Test\\ServicesTests\\PaymentTypeTests.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:35:02.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentTypeService.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\PaymentTypeService.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\PaymentTypeService.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\PaymentTypeService.cs",
+              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\PaymentTypeService.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAAAFkAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:47:22.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductTypeService.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ProductTypeService.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\ProductTypeService.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ProductTypeService.cs",
+              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\ProductTypeService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwDcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:47:42.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ConsumptionTypeTests.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\RepositoryTests\\ConsumptionTypeTests.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\RepositoryTests\\ConsumptionTypeTests.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\RepositoryTests\\ConsumptionTypeTests.cs",
+              "RelativeToolTip": "FinancialOrganizer.Test\\RepositoryTests\\ConsumptionTypeTests.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAvwL0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T15:04:29.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductTypeTests.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\RepositoryTests\\ProductTypeTests.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Test\\RepositoryTests\\ProductTypeTests.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Test\\RepositoryTests\\ProductTypeTests.cs",
+              "RelativeToolTip": "FinancialOrganizer.Test\\RepositoryTests\\ProductTypeTests.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T15:13:55.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ConsumptionTypeService.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ConsumptionTypeService.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\ConsumptionTypeService.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ConsumptionTypeService.cs",
+              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\ConsumptionTypeService.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwGcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:46:41.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ConsumptionTypeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Repository\\ConsumptionTypeRepository.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Database\\Repository\\ConsumptionTypeRepository.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Repository\\ConsumptionTypeRepository.cs",
+              "RelativeToolTip": "FinancialOrganizer.Database\\Repository\\ConsumptionTypeRepository.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAIAwwDMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:57:21.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WindowViewModeViewMapService.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Wpf\\Classes\\Services\\WindowViewModeViewMapService.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Wpf\\Classes\\Services\\WindowViewModeViewMapService.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Wpf\\Classes\\Services\\WindowViewModeViewMapService.cs",
+              "RelativeToolTip": "FinancialOrganizer.Wpf\\Classes\\Services\\WindowViewModeViewMapService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:50:42.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ProductService.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\ProductService.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ProductService.cs",
+              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:47:41.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductCategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ProductCategoryService.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\ProductCategoryService.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\ProductCategoryService.cs",
+              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\ProductCategoryService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:42:22.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrganizationService.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\OrganizationService.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\OrganizationService.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\OrganizationService.cs",
+              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\OrganizationService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:47:10.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IncomeTypeService.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\IncomeTypeService.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\IncomeTypeService.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\IncomeTypeService.cs",
+              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\IncomeTypeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:47:09.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IncomeService.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\IncomeService.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Application\\Services\\DataServices\\IncomeService.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Application\\Services\\DataServices\\IncomeService.cs",
+              "RelativeToolTip": "FinancialOrganizer.Application\\Services\\DataServices\\IncomeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:47:08.398Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 27,
+              "Title": "RegionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Repository\\RegionRepository.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Database\\Repository\\RegionRepository.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Repository\\RegionRepository.cs",
+              "RelativeToolTip": "FinancialOrganizer.Database\\Repository\\RegionRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAiwCsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T07:12:53.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DependecyEnjectionExtencions.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Wpf\\Classes\\DependecyEnjectionExtencions.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Wpf\\Classes\\DependecyEnjectionExtencions.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Wpf\\Classes\\DependecyEnjectionExtencions.cs",
+              "RelativeToolTip": "FinancialOrganizer.Wpf\\Classes\\DependecyEnjectionExtencions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:59:45.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OrganizationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Repository\\OrganizationRepository.cs",
+              "RelativeDocumentMoniker": "FinancialOrganizer.Database\\Repository\\OrganizationRepository.cs",
+              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Repository\\OrganizationRepository.cs",
+              "RelativeToolTip": "FinancialOrganizer.Database\\Repository\\OrganizationRepository.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAADwvzEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T07:13:17.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
               "Title": "StoreModel.cs",
               "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Core\\Models\\StoreModel.cs",
               "RelativeDocumentMoniker": "FinancialOrganizer.Core\\Models\\StoreModel.cs",
@@ -555,7 +572,8 @@
               "RelativeToolTip": "FinancialOrganizer.Core\\Models\\StoreModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-05T07:51:18.839Z"
+              "WhenOpened": "2026-07-05T07:51:18.839Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -565,7 +583,6 @@
               "RelativeDocumentMoniker": "TestProject\\RepositoryTests\\PaymentTypeTests.cs",
               "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\TestProject\\RepositoryTests\\PaymentTypeTests.cs",
               "RelativeToolTip": "TestProject\\RepositoryTests\\PaymentTypeTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-03T07:57:37.282Z"
             },
@@ -577,13 +594,12 @@
               "RelativeDocumentMoniker": "TestProject\\Fixtures\\TestDependencyInjectionExtencions.cs",
               "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\TestProject\\Fixtures\\TestDependencyInjectionExtencions.cs",
               "RelativeToolTip": "TestProject\\Fixtures\\TestDependencyInjectionExtencions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-02T16:17:09.328Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "OrganizationConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\Data\\Configurations\\OrganizationConfiguration.cs",
               "RelativeDocumentMoniker": "FinancialOrganizer.Database\\Data\\Configurations\\OrganizationConfiguration.cs",
@@ -591,11 +607,12 @@
               "RelativeToolTip": "FinancialOrganizer.Database\\Data\\Configurations\\OrganizationConfiguration.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-05T06:59:48.83Z"
+              "WhenOpened": "2026-07-05T06:59:48.83Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Wpf\\App.xaml.cs",
               "RelativeDocumentMoniker": "FinancialOrganizer.Wpf\\App.xaml.cs",
@@ -603,7 +620,8 @@
               "RelativeToolTip": "FinancialOrganizer.Wpf\\App.xaml.cs",
               "ViewState": "AgIAACcAAAAAAAAAAAAvwDYAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-05T06:25:55.172Z"
+              "WhenOpened": "2026-07-05T06:25:55.172Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -613,7 +631,6 @@
               "RelativeDocumentMoniker": "TestProject\\RepositoryTests\\ProductCategoryTests.cs",
               "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\TestProject\\RepositoryTests\\ProductCategoryTests.cs",
               "RelativeToolTip": "TestProject\\RepositoryTests\\ProductCategoryTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-03T07:57:26.173Z"
             },
@@ -625,7 +642,6 @@
               "RelativeDocumentMoniker": "TestProject\\RepositoryTests\\RegionTests.cs",
               "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\TestProject\\RepositoryTests\\RegionTests.cs",
               "RelativeToolTip": "TestProject\\RepositoryTests\\RegionTests.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAgwCAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-02T16:08:45.892Z"
             },
@@ -637,21 +653,8 @@
               "RelativeDocumentMoniker": "TestProject\\RepositoryTests\\OrganizationTests.cs",
               "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\TestProject\\RepositoryTests\\OrganizationTests.cs",
               "RelativeToolTip": "TestProject\\RepositoryTests\\OrganizationTests.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAMABAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-02T16:02:03.279Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "FinancialOrganizer.Database.csproj",
-              "DocumentMoniker": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj",
-              "RelativeDocumentMoniker": "FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj",
-              "ToolTip": "C:\\Users\\peter\\Desktop\\FinancialOrganizer\\FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj",
-              "RelativeToolTip": "FinancialOrganizer.Database\\FinancialOrganizer.Database.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-07-02T16:15:40.946Z"
             }
           ]
         }

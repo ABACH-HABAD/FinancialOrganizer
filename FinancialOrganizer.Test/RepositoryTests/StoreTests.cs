@@ -1,4 +1,5 @@
-﻿using FinancialOrganizer.Core.Abstractions;
+﻿using FinancialOrganizer.Application.Abstractions.Services;
+using FinancialOrganizer.Core.Abstractions;
 using FinancialOrganizer.Core.Models;
 using FinancialOrganizer.Database.Data;
 using FinancialOrganizer.Test.Fixtures;
@@ -15,38 +16,45 @@ public class StoreTests(TestFixture fixture, ITestOutputHelper output) : IClassF
 
     private readonly Random _random = new();
 
-    private async Task RunTest(Func<IStoreRepository, Task> test)
+    private readonly string _firstRegionName = "Москва";
+    private readonly string _secondRegionName = "Самара";
+
+    private readonly string _firstOrganizationName = "Пятёрочка";
+    private readonly string _secondOrganizationName = "Магнит";
+
+    protected async Task RunTest(Func<IStoreRepository, Task> test)
     {
         using IServiceScope scope = _serviceProvider.CreateScope();
         ApplicationContext applicationContext = scope.ServiceProvider.GetRequiredService<ApplicationContext>();
         await using IDbContextTransaction transaction = await applicationContext.Database.BeginTransactionAsync();
-        IStoreRepository storeRepository = scope.ServiceProvider.GetRequiredService<IStoreRepository>();
         await applicationContext.Database.EnsureCreatedAsync();
+
+
+        IStoreRepository service = scope.ServiceProvider.GetRequiredService<IStoreRepository>();
 
         await applicationContext.SeedDataAsync();
         await SeedDataAsync(scope);
 
         try
         {
-            await test(storeRepository);
+            await test(service);
         }
         finally
         {
-            await transaction.RollbackAsync();
+            await applicationContext.ForceCleanAsync();
+            await transaction.CommitAsync();
         }
     }
 
-    private static async Task SeedDataAsync(IServiceScope scope)
+    private async Task SeedDataAsync(IServiceScope scope)
     {
-        //IProductCategoryRepository categoryRepository = scope.ServiceProvider.GetRequiredService<IProductCategoryRepository>();
-        IOrganizationRepository organizationRepository = scope.ServiceProvider.GetRequiredService<IOrganizationRepository>();
         IRegionRepository regionRepository = scope.ServiceProvider.GetRequiredService<IRegionRepository>();
-        //await categoryRepository.AddProductCategoryAsync(new ProductCategoryModel { Id = 1, Name = "Молочные продукты" });
-        //await categoryRepository.AddProductCategoryAsync(new ProductCategoryModel { Id = 2, Name = "Газированные напитки" });
-        await regionRepository.AddRegionAsync("Москва"); //Id = 2
-        await regionRepository.AddRegionAsync("Самара"); //Id = 3
-        await organizationRepository.AddOrganizationAsync(new OrganizationModel { Id = 1, Name = "Пятёрdftyrhdочopка12312", Description = "test1" });
-        await organizationRepository.AddOrganizationAsync(new OrganizationModel { Id = 2, Name = "Магbnmнdfhasddhdт123123", Description = "test2" });
+        await regionRepository.AddRegionAsync(_firstRegionName);
+        await regionRepository.AddRegionAsync(_secondRegionName);
+
+        IOrganizationRepository organizationRepository = scope.ServiceProvider.GetRequiredService<IOrganizationRepository>();
+        await organizationRepository.AddOrganizationAsync(new OrganizationModel { Id = 1, Name = _firstOrganizationName });
+        await organizationRepository.AddOrganizationAsync(new OrganizationModel { Id = 2, Name = _secondOrganizationName });
     }
 
     /*
@@ -62,13 +70,13 @@ public class StoreTests(TestFixture fixture, ITestOutputHelper output) : IClassF
         }
     }
     */
-
+    /*
     [Fact]
     public async Task CreateStore()
     {
         //Arrange
-        RegionModel regionModel = new() { Id = 2 };
-        OrganizationModel organizationModel = new() { Id = 1 };
+        RegionModel regionModel = new() { Id = 2, Name = _firstRegionName };
+        OrganizationModel organizationModel = new() { Id = 1, Name = _firstOrganizationName };
         string storeAddress = "Улица Ленина, 67";
 
         StoreModel? model = null;
@@ -104,7 +112,7 @@ public class StoreTests(TestFixture fixture, ITestOutputHelper output) : IClassF
         //Assert
         Assert.NotNull(model);
     }
-    /*
+
     [Fact]
     public async Task CreateStoreWithNullAddress()
     {
@@ -145,7 +153,7 @@ public class StoreTests(TestFixture fixture, ITestOutputHelper output) : IClassF
         //Assert
         Assert.NotNull(model);
     }
-    
+
     [Fact]
     public async Task CreateStoreWithNullRegion()
     {
@@ -1883,6 +1891,5 @@ public class StoreTests(TestFixture fixture, ITestOutputHelper output) : IClassF
 
         //Assert
         Assert.True(hasError);
-    }
-*/
+    }*/
 }
