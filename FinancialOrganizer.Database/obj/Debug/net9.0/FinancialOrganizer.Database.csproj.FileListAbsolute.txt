@@ -8,9 +8,9 @@ C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\FinancialOrganizer.Database.AssemblyInfoInputs.cache
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\FinancialOrganizer.Database.AssemblyInfo.cs
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\FinancialOrganizer.Database.csproj.CoreCompileInputs.cache
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\FinancialOrganizer.Database.sourcelink.json
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\Financia.6878DEFC.Up2Date
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\FinancialOrganizer.Database.dll
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\refint\FinancialOrganizer.Database.dll
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\FinancialOrganizer.Database.pdb
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\ref\FinancialOrganizer.Database.dll
-C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Database\obj\Debug\net9.0\FinancialOrganizer.Database.sourcelink.json

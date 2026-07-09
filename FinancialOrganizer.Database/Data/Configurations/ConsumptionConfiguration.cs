@@ -29,5 +29,10 @@ internal class ConsumptionConfiguration : IEntityTypeConfiguration<ConsumptionEn
         .WithOne(product => product.Consumption)
         .HasForeignKey<ConsumptionEntity>(consumption => consumption.ProductId)
         .OnDelete(DeleteBehavior.Restrict);
+
+        builder.HasOne(consumption => consumption.ConsumptionType)
+        .WithMany(type => type.Consumptions)
+        .HasForeignKey(consumption => consumption.ConsumptionTypeId)
+        .OnDelete(DeleteBehavior.Restrict);
     }
 }

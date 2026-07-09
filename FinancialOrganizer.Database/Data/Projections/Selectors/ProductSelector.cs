@@ -10,7 +10,6 @@ internal static class ProductSelector
     new ProductModel
     {
         Id = product.Id,
-        Name = product.Name,
         ProductType = product.ProductType != null ?
         new ProductTypeModel
         {

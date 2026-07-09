@@ -2,8 +2,8 @@
 
 public class ProductModel : BaseModel
 {
-    public string Name { get; init; } = string.Empty;
+    public ProductTypeModel ProductType { get; init; } = null!;
+    public StoreModel Store { get; init; } = null!;
 
-    public ProductTypeModel? ProductType { get; init; } = null!;
-    public StoreModel? Store { get; init; } = null!;
+    public override string ToString() => ProductType.ToString();
 }

@@ -9,10 +9,19 @@ namespace FinancialOrganizer.Database.Repository;
 
 public class ProductRepository(ApplicationContext applicationContext) : BaseRepository(applicationContext), IProductRepository
 {
+    public async Task<ProductModel?> GetByIdAsync(int id, CancellationToken cancellationToken = default)
+    {
+        ProductModel? productModel = await _applicationContext.Products
+        .ToProductModel()
+        .FirstOrDefaultAsync(product => product.Id == id, cancellationToken);
+
+        return productModel;
+    }
+
     public async Task<List<ProductModel>> GetAllProductsAsync(CancellationToken cancellationToken = default)
     {
         List<ProductModel> products = await _applicationContext.Products
-        .ToProductModels()
+        .ToProductModel()
         .ToListAsync(cancellationToken);
 
         return products;
@@ -20,15 +29,23 @@ public class ProductRepository(ApplicationContext applicationContext) : BaseRepo
 
     public async Task AddProductAsync(ProductModel product, CancellationToken cancellationToken = default)
     {
-        await _applicationContext.Products.AddAsync
-        (
-        new ProductEntity
+        ProductEntity productEnity = new()
         {
-            Name = product.Name,
             ProductTypeId = product.ProductType!.Id,
             StoreId = product.Store!.Id
-        },
-        cancellationToken);
+        };
+
+        await _applicationContext.Products.AddAsync(productEnity, cancellationToken);
+
+        await _applicationContext.SaveChangesAsync(cancellationToken);
+    }
+
+    public async Task UpdateProductAsync(ProductModel productModel, CancellationToken cancellationToken = default)
+    {
+        ProductEntity productEnity = await _applicationContext.Products.FirstAsync(product => product.Id == productModel.Id, cancellationToken);
+
+        productEnity.ProductTypeId = productModel.ProductType!.Id;
+        productEnity.StoreId = productModel.Store!.Id;
 
         await _applicationContext.SaveChangesAsync(cancellationToken);
     }

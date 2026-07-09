@@ -1,0 +1,98 @@
+﻿<Window x:Class="FinancialOrganizer.Wpf.Windows.DialogWindows.ProductDialogWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FinancialOrganizer.Wpf.Windows.DialogWindows"
+        mc:Ignorable="d"
+        Title="ProductDialogWindow" 
+        ResizeMode="CanMinimize"
+        Height="400" Width="600">
+    <Grid Style="{StaticResource BackgroundGrid1}">
+        <Grid Style="{StaticResource DataWindowOuterGrid}">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid Grid.Row="0" Style="{StaticResource DataWindowInnerGrid}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <TextBlock 
+                Grid.Column="0"  
+                Text="Катогрия продукта:" 
+                Style="{StaticResource DataWindowTextBlock}"/>
+                <ComboBox 
+                Grid.Column="1" 
+                Style="{StaticResource DataWindowComboBox}"
+                ItemsSource="{Binding ProductCategories}"
+                SelectedItem="{Binding SelectedProductCategory, UpdateSourceTrigger=PropertyChanged}" />
+            </Grid>
+            <Grid Grid.Row="1" Style="{StaticResource DataWindowInnerGrid}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <TextBlock 
+                Grid.Column="0"  
+                Text="Тип продукта:"
+                Style="{StaticResource DataWindowTextBlock}"/>
+                <ComboBox 
+                Grid.Column="1" 
+                Style="{StaticResource DataWindowComboBox}"
+                ItemsSource="{Binding ProductTypes}"
+                SelectedItem="{Binding SelectedProductType, UpdateSourceTrigger=PropertyChanged}" />
+            </Grid>
+            <Grid Grid.Row="2" Style="{StaticResource DataWindowInnerGrid}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <TextBlock 
+                Grid.Column="0"  
+                Text="Регион магазина:"
+                Style="{StaticResource DataWindowTextBlock}"/>
+                <ComboBox 
+                Grid.Column="1" 
+                Style="{StaticResource DataWindowComboBox}"
+                ItemsSource="{Binding Regions}"
+                SelectedItem="{Binding SelectedRegion, UpdateSourceTrigger=PropertyChanged}" />
+            </Grid>
+            <Grid Grid.Row="3" Style="{StaticResource DataWindowInnerGrid}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <TextBlock 
+                Grid.Column="0"  
+                Text="Магазин:"
+                Style="{StaticResource DataWindowTextBlock}"/>
+                <ComboBox 
+                Grid.Column="1" 
+                Style="{StaticResource DataWindowComboBox}"
+                ItemsSource="{Binding Stores}"
+                SelectedItem="{Binding SelectedStore, UpdateSourceTrigger=PropertyChanged}" />
+            </Grid>
+            <Grid Grid.Row="4" Style="{StaticResource DataWindowInnerGrid}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <Button 
+                Grid.Column="0" 
+                x:Name="AcceptButton" 
+                Content="Сохранить" 
+                Command="{Binding AcceptCommand}"/>
+                <Button 
+                Grid.Column="1" 
+                x:Name="DenyButton" 
+                Content="Отменить"
+                Command="{Binding DenyCommand}"/>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>

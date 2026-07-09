@@ -2,8 +2,6 @@
 
 internal class ProductEntity : BaseEntity
 {
-    public string Name { get; set; } = string.Empty;
-
     public int ProductTypeId { get; set; }
     public int StoreId { get; set; }
 

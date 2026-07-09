@@ -26,7 +26,6 @@ IDataRequirableViewModel<OrganizationModel>
     private RegionModel? _selectedRegion;
     private OrganizationModel _selectedOrganization = null!;
 
-    public ObservableCollection<RegionModel> Regions { get; } = [];
     public ObservableCollection<OrganizationModel> Organizations { get; } = [];
 
     public ICommand AcceptCommand { get; }
@@ -102,31 +101,25 @@ IDataRequirableViewModel<OrganizationModel>
             }
         }
 
-        foreach (RegionModel model in Regions)
-        {
-            if (model.Id == data.Region?.Id)
-            {
-                SelectedRegion = model;
-                break;
-            }
-        }
+        if (data.Region != null) SelectedRegion = data.Region;
     }
 
     public void LoadData(params object[] requredData)
     {
         foreach (object item in requredData)
         {
-            if (item is IEnumerable<RegionModel> regions) LoadData(regions);
-            if (item is IEnumerable<OrganizationModel> organizations) LoadData(organizations);
+            if (item is RegionModel region) SelectedRegion = region;
+            else if (item is IEnumerable<RegionModel> regions) LoadData(regions);
+            else if (item is IEnumerable<OrganizationModel> organizations) LoadData(organizations);
         }
     }
 
     public void LoadData(IEnumerable<RegionModel> data)
     {
-        Regions.Clear();
         foreach (RegionModel model in data)
         {
-            Regions.Add(model);
+            SelectedRegion = model;
+            break;
         }
     }
 

@@ -7,7 +7,7 @@
         mc:Ignorable="d"
         Title="Редактирование организации" 
         Height="350" Width="600">
-    <Grid>
+    <Grid Style="{StaticResource BackgroundGrid1}">
         <Grid Style="{StaticResource DataWindowOuterGrid}">
             <Grid.RowDefinitions>
                 <RowDefinition Height="Auto"/>

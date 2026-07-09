@@ -7,11 +7,10 @@
         mc:Ignorable="d"
         Title="Создание магазина" 
         ResizeMode="CanMinimize"
-        Height="400" Width="600">
-    <Grid>
+        Height="350" Width="600">
+    <Grid Style="{StaticResource BackgroundGrid1}">
         <Grid Style="{StaticResource DataWindowOuterGrid}">
             <Grid.RowDefinitions>
-                <RowDefinition Height="Auto"/>
                 <RowDefinition Height="Auto"/>
                 <RowDefinition Height="Auto"/>
                 <RowDefinition Height="*"/>
@@ -25,22 +24,12 @@
                 <TextBox 
                 Grid.Column="1" 
                 x:Name="AddressTextBox"
+                TextWrapping="Wrap"
+                MinHeight="75"
+                Style="{StaticResource DataWindowDescriptionTextBox}"
                 Text="{Binding Address, UpdateSourceTrigger=PropertyChanged}"/>
             </Grid>
             <Grid Grid.Row="1" Style="{StaticResource DataWindowInnerGrid}">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition/>
-                    <ColumnDefinition/>
-                </Grid.ColumnDefinitions>
-                <TextBlock Grid.Column="0"  Text="Регион:" Style="{StaticResource DataWindowTextBlock}"/>
-                <ComboBox 
-                Grid.Column="1" 
-                Name="RegionsCombo" 
-                Style="{StaticResource DataWindowComboBox}"
-                ItemsSource="{Binding Regions}"
-                SelectedItem="{Binding SelectedRegion, UpdateSourceTrigger=PropertyChanged}" />
-            </Grid>
-            <Grid Grid.Row="2" Style="{StaticResource DataWindowInnerGrid}">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition/>
                     <ColumnDefinition/>
@@ -53,7 +42,7 @@
                 ItemsSource="{Binding Organizations}"
                 SelectedItem="{Binding SelectedOrganization, UpdateSourceTrigger=PropertyChanged}" />
             </Grid>
-            <Grid Grid.Row="4" Style="{StaticResource DataWindowInnerGrid}">
+            <Grid Grid.Row="2" Style="{StaticResource DataWindowInnerGrid}">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition/>
                     <ColumnDefinition/>

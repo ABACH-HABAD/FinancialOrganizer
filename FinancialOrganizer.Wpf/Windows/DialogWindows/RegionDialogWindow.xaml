@@ -8,7 +8,7 @@
         Title="Создание нового региона"
         ResizeMode="CanMinimize"
         Height="250" Width="700">
-    <Grid>
+    <Grid Style="{StaticResource BackgroundGrid1}">
         <Grid Style="{StaticResource DataWindowOuterGrid}">
             <Grid.RowDefinitions>
                 <RowDefinition Height="Auto"/>

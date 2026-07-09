@@ -5,12 +5,13 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:FinancialOrganizer.Wpf.Windows.DialogWindows"
         mc:Ignorable="d"
-        Title="Редактирование магазина" 
+        Title="Транзакция" 
         ResizeMode="CanMinimize"
-        Height="400" Width="600">
-    <Grid>
-        <Grid Style="{StaticResource DataWindowOuterGrid}">
+        Height="600" Width="800">
+    <Grid Style="{StaticResource BackgroundGrid1}">
+        <Grid Style="{StaticResource DataWindowOuterGrid}" MinWidth="550">
             <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
                 <RowDefinition Height="Auto"/>
                 <RowDefinition Height="Auto"/>
                 <RowDefinition Height="Auto"/>
@@ -21,36 +22,168 @@
                     <ColumnDefinition/>
                     <ColumnDefinition/>
                 </Grid.ColumnDefinitions>
-                <TextBlock Grid.Column="0"  Text="Введите адрес:" Style="{StaticResource DataWindowTextBlock}"/>
+                <TextBlock
+                Grid.Column="0" 
+                Text="Сумма:"
+                Style="{StaticResource DataWindowTextBlock}"/>
                 <TextBox
                 Grid.Column="1"
                 x:Name="AddressTextBox"
-                Text="{Binding Address, UpdateSourceTrigger=PropertyChanged}"/>
+                Text="{Binding Price, UpdateSourceTrigger=PropertyChanged}"/>
             </Grid>
             <Grid Grid.Row="1" Style="{StaticResource DataWindowInnerGrid}">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition/>
                     <ColumnDefinition/>
                 </Grid.ColumnDefinitions>
-                <TextBlock Grid.Column="0"  Text="Регион:" Style="{StaticResource DataWindowTextBlock}"/>
+                <TextBlock 
+                Grid.Column="0"  
+                Text="Тип оплаты:" 
+                Style="{StaticResource DataWindowTextBlock}"/>
                 <ComboBox 
-                Grid.Column="1"
-                Name="RegionsCombo"
+                Grid.Column="1" 
                 Style="{StaticResource DataWindowComboBox}"
-                ItemsSource="{Binding Regions}"
-                SelectedItem="{Binding SelectedRegion, UpdateSourceTrigger=PropertyChanged}"/>
+                ItemsSource="{Binding PaymentTypes}"
+                SelectedItem="{Binding SelectedPaymentType, UpdateSourceTrigger=PropertyChanged}"/>
             </Grid>
-            <Grid Grid.Row="2" Style="{StaticResource DataWindowInnerGrid}">
+            <Grid Grid.Row="2">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition/>
                     <ColumnDefinition/>
                 </Grid.ColumnDefinitions>
-                <TextBlock Grid.Column="0"  Text="Организация:" Style="{StaticResource DataWindowTextBlock}"/>
-                <ComboBox 
-                Grid.Column="1" 
-                Name="OrganizationCombo" 
-                Style="{StaticResource DataWindowComboBox}"
-                ItemsSource="{Binding Organizations}" SelectedItem="{Binding SelectedOrganization, UpdateSourceTrigger=PropertyChanged}"/>
+                <RadioButton
+                IsEnabled="{Binding CanChangeMode}"
+                IsChecked="{Binding IncomeMode}"
+                Content="Доход"
+                GroupName="TransactionType"
+                Grid.Column="0"
+                HorizontalAlignment="Center"
+                HorizontalContentAlignment="Center"
+                VerticalContentAlignment="Center"
+                VerticalAlignment="Center"/>
+                <RadioButton
+                IsEnabled="{Binding CanChangeMode}"
+                IsChecked="{Binding ConsumptionMode}"
+                Content="Расход"
+                GroupName="TransactionType"
+                Grid.Column="1"
+                HorizontalAlignment="Center"
+                VerticalContentAlignment="Center"
+                HorizontalContentAlignment="Center"/>
+            </Grid>
+            <Grid Grid.Row="3">
+                <Grid Style="{StaticResource ConsumptionGrid}">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid Grid.Row="0" Style="{StaticResource DataWindowInnerGrid}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock 
+                                Grid.Column="0"  
+                                Text="Тип расхода:" 
+                                Style="{StaticResource DataWindowTextBlock}"/>
+                        <ComboBox 
+                                Grid.Column="1" 
+                                Style="{StaticResource DataWindowComboBox}"
+                                ItemsSource="{Binding ConsumptionTypes}"
+                                SelectedItem="{Binding SelectedConsumptionType, UpdateSourceTrigger=PropertyChanged}"/>
+                    </Grid>
+                    <Grid Grid.Row="1" Style="{StaticResource DataWindowInnerGrid}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock 
+                                Grid.Column="0"  
+                                Text="Товар:" 
+                                Style="{StaticResource DataWindowTextBlock}"/>
+                        <Border 
+                                Grid.Column="1"
+                                Style="{StaticResource ItemBorder}">
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid Grid.Row="0" Style="{StaticResource DataWindowInnerGrid}">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition/>
+                                        <ColumnDefinition/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock 
+                                                Grid.Column="0"  
+                                                Text="Магазин покупки:" 
+                                                Style="{StaticResource DataWindowTextBlock}"/>
+                                    <TextBlock 
+                                                Grid.Column="1" 
+                                                Style="{StaticResource DataWindowTextBlock}"
+                                                TextWrapping="Wrap"
+                                                Text="{Binding SelectedProduct.Store.FullAddress}"/>
+                                </Grid>
+                                <Grid Grid.Row="1" Style="{StaticResource DataWindowInnerGrid}">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition/>
+                                        <ColumnDefinition/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock 
+                                                Grid.Column="0"  
+                                                Text="Тип товара:" 
+                                                Style="{StaticResource DataWindowTextBlock}"/>
+                                    <TextBlock 
+                                                Grid.Column="1" 
+                                                TextWrapping="Wrap"
+                                                Style="{StaticResource DataWindowTextBlock}"
+                                                Text="{Binding SelectedProduct.ProductType.Name}"/>
+                                </Grid>
+                                <Button
+                                        Grid.Row="2"
+                                        Content="{Binding ProductButtonMode}"
+                                        Command="{Binding ProductCommand}"
+                                        />
+                            </Grid>
+                        </Border>
+                    </Grid>
+                    <Grid Grid.Row="2" Style="{StaticResource DataWindowInnerGrid}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock 
+                                Grid.Column="0"  
+                                Text="Количество:" 
+                                Style="{StaticResource DataWindowTextBlock}"/>
+                        <TextBox 
+                                Grid.Column="1" 
+                                Style="{StaticResource DataWindowTextBox}"
+                                Text="{Binding Count}"  />
+                    </Grid>
+                </Grid>
+                <Grid Style="{StaticResource IncomeGrid}">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid Grid.Row="0" Style="{StaticResource DataWindowInnerGrid}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock 
+                                Grid.Column="0"  
+                                Text="Источник дохода:" 
+                                Style="{StaticResource DataWindowTextBlock}"/>
+                        <ComboBox 
+                                Grid.Column="1" 
+                                Style="{StaticResource DataWindowComboBox}"
+                                ItemsSource="{Binding IncomeSources}"
+                                SelectedItem="{Binding SelectedIncomeSource, UpdateSourceTrigger=PropertyChanged}"/>
+                    </Grid>
+                </Grid>
             </Grid>
             <Grid Grid.Row="4" Style="{StaticResource DataWindowInnerGrid}">
                 <Grid.ColumnDefinitions>

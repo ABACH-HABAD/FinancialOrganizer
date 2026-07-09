@@ -17,21 +17,41 @@ public class MainViewModel : BaseDataViewModel
     public ObservableCollection<ProductTypeModel> ProductTypes { get; } = [];
     public ObservableCollection<RegionModel> Regions { get; } = [];
     public ObservableCollection<OrganizationModel> Organizations { get; } = [];
-    public ObservableCollection<StoreModel> Stores { get; } = [];
     public ObservableCollection<IncomeSourceModel> IncomeSources { get; } = [];
     public ObservableCollection<PaymentTypeModel> PaymentTypes { get; } = [];
 
-    //ConsumptionType
-    private ConsumptionTypeModel _selectedConsumptionType = null!;
-    public ConsumptionTypeModel SelectedConsumptionType
+    //Transaction
+    private bool _isAddingTransaction;
+    public bool IsAddingTransaction
     {
-        get => _selectedConsumptionType;
+        get => _isAddingTransaction;
         set
         {
-            ChangeProperty(ref _selectedConsumptionType, value);
+            ChangeProperty(ref _isAddingTransaction, value);
         }
     }
 
+    private bool _isUpdatingTransaction;
+    public bool IsUpdatingTransaction
+    {
+        get => _isUpdatingTransaction;
+        set
+        {
+            ChangeProperty(ref _isUpdatingTransaction, value);
+        }
+    }
+
+    private bool _isDeletingTransaction;
+    public bool IsDeletingTransaction
+    {
+        get => _isDeletingTransaction;
+        set
+        {
+            ChangeProperty(ref _isDeletingTransaction, value);
+        }
+    }
+
+    //ConsumptionType
     private bool _isAddingConsumptionType;
     public bool IsAddingConsumptionType
     {
@@ -63,16 +83,6 @@ public class MainViewModel : BaseDataViewModel
     }
 
     //ProductCategory
-    private ProductCategoryModel _selectedProductCategory = null!;
-    public ProductCategoryModel SelectedProductCategory
-    {
-        get => _selectedProductCategory;
-        set
-        {
-            ChangeProperty(ref _selectedProductCategory, value);
-        }
-    }
-
     private bool _isAddingProductCategory;
     public bool IsAddingProductCategory
     {
@@ -104,16 +114,6 @@ public class MainViewModel : BaseDataViewModel
     }
 
     //ProductType
-    private ProductTypeModel _selectedProductType = null!;
-    public ProductTypeModel SelectedProductType
-    {
-        get => _selectedProductType;
-        set
-        {
-            ChangeProperty(ref _selectedProductType, value);
-        }
-    }
-
     private bool _isAddingProductType;
     public bool IsAddingProductType
     {
@@ -145,16 +145,6 @@ public class MainViewModel : BaseDataViewModel
     }
 
     //Region
-    private RegionModel _selectedRegion = null!;
-    public RegionModel SelectedRegion
-    {
-        get => _selectedRegion;
-        set
-        {
-            ChangeProperty(ref _selectedRegion, value);
-        }
-    }
-
     private bool _isAddingRegion;
     public bool IsAddingRegion
     {
@@ -186,16 +176,6 @@ public class MainViewModel : BaseDataViewModel
     }
 
     //Store
-    private StoreModel _selectedStore = null!;
-    public StoreModel SelectedStore
-    {
-        get => _selectedStore;
-        set
-        {
-            ChangeProperty(ref _selectedStore, value);
-        }
-    }
-
     private bool _isAddingStore;
     public bool IsAddingStore
     {
@@ -320,13 +300,19 @@ public class MainViewModel : BaseDataViewModel
     }
 
     //Loaders
+    public ICommand LoadTransactionsCommand { get; }
     public ICommand LoadConsumptionTypesCommand { get; }
     public ICommand LoadProductCategoriesCommand { get; }
     public ICommand LoadRegionsCommand { get; }
     public ICommand LoadOrganizationsCommand { get; }
-    public ICommand LoadStoresCommand { get; }
     public ICommand LoadIncomeSourcesCommand { get; }
     public ICommand LoadPaymentTypesCommand { get; }
+
+    //Transaction
+    public ICommand ShowStatisticsCommand { get; }
+    public ICommand AddTransactionCommand { get; }
+    public ICommand UpdateTransactionCommand { get; }
+    public ICommand DeleteTransactionCommand { get; }
 
     //ConsumptionType
     public ICommand AddConsumptionTypeCommand { get; }
@@ -383,13 +369,18 @@ public class MainViewModel : BaseDataViewModel
     )
     {
         //Loads
+        LoadTransactionsCommand = new AsyncRelayCommand(LoadTransactionsAsync);
         LoadConsumptionTypesCommand = new AsyncRelayCommand(LoadConsumptionTypesAsync);
         LoadProductCategoriesCommand = new AsyncRelayCommand(LoadProductCategoriesAsync);
         LoadRegionsCommand = new AsyncRelayCommand(LoadRegionsAsync);
         LoadOrganizationsCommand = new AsyncRelayCommand(LoadOrganizationAsync);
-        LoadStoresCommand = new AsyncRelayCommand(LoadStoresAllAsync);
         LoadIncomeSourcesCommand = new AsyncRelayCommand(LoadIncomeSourcesAsync);
         LoadPaymentTypesCommand = new AsyncRelayCommand(LoadPayTypesAsync);
+
+        ShowStatisticsCommand = new AsyncRelayCommand(ShowStatisticsAsync);
+        AddTransactionCommand = new AsyncRelayCommand(AddTransactionAsync, CanAddTransaction);
+        UpdateTransactionCommand = new AsyncRelayCommand<BaseTransactionModel>(UpdateTransactionAsync, CanUpdateTransaction);
+        DeleteTransactionCommand = new AsyncRelayCommand<BaseTransactionModel>(DeleteTransactionAsync, CanDeleteTransaction);
 
         AddConsumptionTypeCommand = new AsyncRelayCommand(AddConsumptionTypeAsync, CanAddConsumptionType);
         UpdateConsumptionTypeCommand = new AsyncRelayCommand<ConsumptionTypeModel>(UpdateConsumptionTypeAsync, CanUpdateConsumptionType);
@@ -411,7 +402,7 @@ public class MainViewModel : BaseDataViewModel
         UpdateOrganizationCommand = new AsyncRelayCommand<OrganizationModel>(UpdateOrganizationAsync, CanUpdateOrganization);
         DeleteOrganizationCommand = new AsyncRelayCommand<OrganizationModel>(DeleteOrganizationAsync, CanDeleteOrganization);
 
-        AddStoreCommand = new AsyncRelayCommand(AddStoreAsync, CanAddStore);
+        AddStoreCommand = new AsyncRelayCommand<RegionModel>(AddStoreAsync, CanAddStore);
         UpdateStoreCommand = new AsyncRelayCommand<StoreModel>(UpdateStoreAsync, CanUpdateStore);
         DeleteStoreCommand = new AsyncRelayCommand<StoreModel>(DeleteStoreAsync, CanDeleteStore);
 
@@ -424,16 +415,64 @@ public class MainViewModel : BaseDataViewModel
         DeletePaymentTypeCommand = new AsyncRelayCommand<PaymentTypeModel>(DeletePaymentTypeAsync, CanDeletePaymentType);
 
         //ExecuteLoads
+        LoadTransactionsCommand.Execute(null);
         LoadConsumptionTypesCommand.Execute(null);
         LoadProductCategoriesCommand.Execute(null);
         LoadRegionsCommand.Execute(null);
         LoadOrganizationsCommand.Execute(null);
-        LoadStoresCommand.Execute(null);
         LoadIncomeSourcesCommand.Execute(null);
         LoadPaymentTypesCommand.Execute(null);
     }
 
     //Транзакции
+    public async Task LoadTransactionsAsync()
+    {
+        await LoadDataAsync<ITransactionService, BaseTransactionModel>(new LoadDataRequest<BaseTransactionModel>(Transactions));
+    }
+
+    public async Task ShowStatisticsAsync()
+    {
+
+    }
+
+    private async Task AddTransactionAsync()
+    {
+        IsAddingTransaction = true;
+        await AddDataAsync<ITransactionService, TransactionDialogViewModel, BaseTransactionModel>(new CreateDataRequest
+        (
+            DialogTitle: "Добавление финансовой опреации",
+            DataReloadCommand: LoadTransactionsCommand,
+            RequredData: [PaymentTypes, IncomeSources, ConsumptionTypes, ProductCategories, Regions]
+        ));
+        IsAddingTransaction = false;
+    }
+
+    private async Task UpdateTransactionAsync(BaseTransactionModel transaction)
+    {
+        IsUpdatingTransaction = true;
+        await UpdateDataAsync<ITransactionService, TransactionDialogViewModel, BaseTransactionModel>(new UpdateDataRequest<BaseTransactionModel>
+        (
+            DialogTitle: $"Редактирование {transaction.DisplayType}а {transaction}",
+            Data: transaction,
+            DataReloadCommand: LoadTransactionsCommand,
+            RequredData: [PaymentTypes, IncomeSources, ConsumptionTypes, ProductCategories, Regions]
+        ));
+        IsUpdatingTransaction = false;
+    }
+
+    private async Task DeleteTransactionAsync(BaseTransactionModel transaction)
+    {
+        IsDeletingTransaction = true;
+        await DeleteDataAsync<ITransactionService, BaseTransactionModel>(new DeleteDataRequest<BaseTransactionModel>
+        (
+            Title: $"Удаление {transaction.DisplayType}а {transaction}",
+            Message: $"Вы уверены что хотите удалить {transaction.DisplayType} {transaction}?",
+            Data: transaction,
+            DataReloadCommand: LoadTransactionsCommand
+        ));
+        IsDeletingTransaction = false;
+    }
+
 
     //Типы оплаты
     public async Task LoadConsumptionTypesAsync()
@@ -599,18 +638,6 @@ public class MainViewModel : BaseDataViewModel
         IsDeletingRegion = false;
     }
 
-    private static async Task SelectRegionAsync()
-    {
-        /*
-        if (sender is not Button button) throw new Exception("Отправителем может быть только кнопка");
-
-        if (button.DataContext is RegionModel regionModel)
-        {
-            await LoadStoresByRegionAsync(regionModel.Id);
-        }
-        */
-    }
-
     //Организации
     private async Task LoadOrganizationAsync()
     {
@@ -654,17 +681,7 @@ public class MainViewModel : BaseDataViewModel
     }
 
     //Магазины
-    private async Task LoadStoresByRegionAsync() //int regionId
-    {
-        await LoadDataAsync<IStoreService, StoreModel>(new LoadDataRequest<StoreModel>(Stores));
-    }
-
-    private async Task LoadStoresAllAsync()
-    {
-        await LoadDataAsync<IStoreService, StoreModel>(new LoadDataRequest<StoreModel>(Stores));
-    }
-
-    private async Task AddStoreAsync()
+    private async Task AddStoreAsync(RegionModel region)
     {
         IsAddingStore = true;
         await AddDataAsync<IStoreService, StoreDialogViewModel, StoreModel>(new CreateDataRequest
@@ -673,9 +690,9 @@ public class MainViewModel : BaseDataViewModel
             RequredData:
             [
                 Organizations,
-                Regions
+                region
             ],
-            DataReloadCommand: LoadStoresCommand
+            DataReloadCommand: LoadRegionsCommand
         ));
         IsAddingStore = false;
     }
@@ -692,7 +709,7 @@ public class MainViewModel : BaseDataViewModel
                 Organizations,
                 Regions
             ],
-            DataReloadCommand: LoadStoresCommand
+            DataReloadCommand: LoadRegionsCommand
         ));
         IsUpdatingStore = false;
     }
@@ -705,7 +722,7 @@ public class MainViewModel : BaseDataViewModel
             Title: $"Удаление магазина {store}",
             Message: $"Вы уверены, что хотите удалить магазин {store}?",
             Data: store,
-            DataReloadCommand: LoadStoresCommand
+            DataReloadCommand: LoadRegionsCommand
         ));
         IsDeletingStore = false;
     }
@@ -796,6 +813,10 @@ public class MainViewModel : BaseDataViewModel
         IsDeletingPaymentType = false;
     }
 
+    private bool CanAddTransaction() => !IsAddingConsumptionType;
+    private bool CanUpdateTransaction(BaseTransactionModel parametr) => !IsUpdatingTransaction;
+    private bool CanDeleteTransaction(BaseTransactionModel parametr) => !IsDeletingTransaction;
+
     private bool CanAddConsumptionType() => !IsAddingConsumptionType;
     private bool CanUpdateConsumptionType(ConsumptionTypeModel parametr) => !IsUpdatingConsumptionType;
     private bool CanDeleteConsuptionType(ConsumptionTypeModel parametr) => !IsDeletingConsumptionType;
@@ -816,7 +837,7 @@ public class MainViewModel : BaseDataViewModel
     private bool CanUpdateRegion(RegionModel parametr) => !IsUpdatingRegion && parametr.Id != 1;
     private bool CanDeleteRegion(RegionModel parametr) => !IsDeletingRegion && parametr.Id != 1;
 
-    private bool CanAddStore() => !IsAddingStore;
+    private bool CanAddStore(RegionModel parametr) => !IsAddingStore;
     private bool CanUpdateStore(StoreModel parametr) => !IsUpdatingStore;
     private bool CanDeleteStore(StoreModel parametr) => !IsDeletingStore;
 

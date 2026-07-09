@@ -8,6 +8,8 @@ public class WindowViewModeViewMapService : IViewModelViewMap
 {
     private readonly Dictionary<Type, Type> _viewsMap = new()
     {
+        {typeof(TransactionDialogViewModel), typeof(TransactionDialogWindow) },
+        {typeof(ProductDialogViewModel), typeof(ProductDialogWindow)  },
         {typeof(ConsumptionTypeDialogViewModel), typeof(ConsumptionTypeDialogWindow) },
         {typeof(OrganizationDialogViewModel), typeof(OrganizationDialogWindow) },
         {typeof(PaymentTypeDialogViewModel), typeof(PaymentTypeDialogWindow) },

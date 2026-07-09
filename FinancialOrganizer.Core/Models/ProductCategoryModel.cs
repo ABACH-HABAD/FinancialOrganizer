@@ -17,4 +17,6 @@ public class ProductCategoryModel : BaseModel
     {
         get => _productTypes;
     }
+
+    public override string ToString() => Name;
 }

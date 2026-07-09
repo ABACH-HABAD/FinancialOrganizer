@@ -6,4 +6,6 @@ public class IncomeSourceModel : BaseModel
     public OrganizationModel Organization { get; init; } = null!;
 
     public string FullName => $"{Description} ({Organization.Name})";
+
+    public override string ToString() => FullName;
 }

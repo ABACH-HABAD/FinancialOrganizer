@@ -4,5 +4,6 @@
         <ResourceDictionary Source="/Styles/DefaultStyles.xaml"/>
         <ResourceDictionary Source="/Styles/ItemsControlsStyles.xaml"/>
         <ResourceDictionary Source="/Styles/DataWindowsStyles.xaml" />
+        <ResourceDictionary Source="/Styles/ScorllViewStyles.xaml" />
     </ResourceDictionary.MergedDictionaries>
 </ResourceDictionary>

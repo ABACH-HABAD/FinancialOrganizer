@@ -10,13 +10,6 @@ internal class ProductConfiguration : IEntityTypeConfiguration<ProductEntity>
     {
         builder.HasKey(product => product.Id);
 
-        builder.Property(product => product.Name)
-        .IsRequired()
-        .HasMaxLength(100);
-
-        builder.HasIndex(product => product.Name)
-        .IsUnique();
-
         builder.HasOne(product => product.ProductType)
         .WithMany(type => type.Products)
         .HasForeignKey(product => product.ProductTypeId)

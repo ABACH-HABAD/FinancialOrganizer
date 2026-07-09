@@ -5,8 +5,8 @@ C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9.0\FinancialOrganizer.Core.AssemblyInfoInputs.cache
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9.0\FinancialOrganizer.Core.AssemblyInfo.cs
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9.0\FinancialOrganizer.Core.csproj.CoreCompileInputs.cache
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9.0\FinancialOrganizer.Core.sourcelink.json
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9.0\FinancialOrganizer.Core.dll
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9.0\refint\FinancialOrganizer.Core.dll
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9.0\FinancialOrganizer.Core.pdb
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9.0\ref\FinancialOrganizer.Core.dll
-C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Core\obj\Debug\net9.0\FinancialOrganizer.Core.sourcelink.json

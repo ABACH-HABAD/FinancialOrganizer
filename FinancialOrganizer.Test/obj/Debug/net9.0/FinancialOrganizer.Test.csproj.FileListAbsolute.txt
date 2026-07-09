@@ -147,10 +147,10 @@ C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Test\obj\Debug\net9
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Test\obj\Debug\net9.0\FinancialOrganizer.Test.AssemblyInfoInputs.cache
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Test\obj\Debug\net9.0\FinancialOrganizer.Test.AssemblyInfo.cs
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Test\obj\Debug\net9.0\FinancialOrganizer.Test.csproj.CoreCompileInputs.cache
+C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Test\obj\Debug\net9.0\FinancialOrganizer.Test.sourcelink.json
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Test\obj\Debug\net9.0\Financia.6D244D7A.Up2Date
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Test\obj\Debug\net9.0\FinancialOrganizer.Test.dll
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Test\obj\Debug\net9.0\refint\FinancialOrganizer.Test.dll
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Test\obj\Debug\net9.0\FinancialOrganizer.Test.pdb
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Test\obj\Debug\net9.0\FinancialOrganizer.Test.genruntimeconfig.cache
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Test\obj\Debug\net9.0\ref\FinancialOrganizer.Test.dll
-C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Test\obj\Debug\net9.0\FinancialOrganizer.Test.sourcelink.json

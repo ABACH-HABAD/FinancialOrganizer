@@ -6,7 +6,7 @@ namespace FinancialOrganizer.Database.Data.Projections.QueryExtencions;
 
 internal static class QueryProductSelectorExtencions
 {
-    public static IQueryable<ProductModel> ToProductModels(this IQueryable<ProductEntity> query)
+    public static IQueryable<ProductModel> ToProductModel(this IQueryable<ProductEntity> query)
     {
         return query.Select(ProductSelector.ToProductModel);
     }

@@ -1,7 +1,6 @@
 ﻿using FinancialOrganizer.Core.Abstractions;
 using FinancialOrganizer.Core.Models;
 using FinancialOrganizer.Database.Data;
-using FinancialOrganizer.Database.Repository;
 using FinancialOrganizer.Test.Fixtures;
 using Microsoft.EntityFrameworkCore.Storage;
 using Microsoft.Extensions.DependencyInjection;

@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
 C:\Users\peter\Desktop\FinancialOrganizer\FinancialOrganizer.Wpf\App.xaml
-14-403326798
+16-1775110410
 
-19-1140520546
+20-1298901879
 241-18999794
-Styles\DataWindowsStyles.xaml;Styles\DefaultStyles.xaml;Styles\ItemsControlsStyles.xaml;Styles\UiStyle.xaml;Windows\DialogWindows\ConsumptionTypeDialogWindow.xaml;Windows\DialogWindows\IncomeSourceDialogWindow.xaml;Windows\DialogWindows\OrganizationDialogWindow.xaml;Windows\DialogWindows\PaymentTypeDialogWindow.xaml;Windows\DialogWindows\ProductCategoryDialogWindow.xaml;Windows\DialogWindows\ProductTypeDialogWindow.xaml;Windows\DialogWindows\RegionDialogWindow.xaml;Windows\DialogWindows\StoreDialogWindow.xaml;Windows\DialogWindows\TransactionDialogWindow.xaml;Windows\MainWindow.xaml;
+Styles\DataWindowsStyles.xaml;Styles\DefaultStyles.xaml;Styles\ItemsControlsStyles.xaml;Styles\ScorllViewStyles.xaml;Styles\UiStyle.xaml;Windows\DialogWindows\ConsumptionTypeDialogWindow.xaml;Windows\DialogWindows\IncomeSourceDialogWindow.xaml;Windows\DialogWindows\OrganizationDialogWindow.xaml;Windows\DialogWindows\PaymentTypeDialogWindow.xaml;Windows\DialogWindows\ProductCategoryDialogWindow.xaml;Windows\DialogWindows\ProductDialogWindow.xaml;Windows\DialogWindows\ProductTypeDialogWindow.xaml;Windows\DialogWindows\RegionDialogWindow.xaml;Windows\DialogWindows\StoreDialogWindow.xaml;Windows\DialogWindows\TransactionDialogWindow.xaml;Windows\MainWindow.xaml;
 
 False
 
