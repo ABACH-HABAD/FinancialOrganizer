@@ -10,7 +10,7 @@ internal static class ProductSelector
     new ProductModel
     {
         Id = product.Id,
-        ProductType = product.ProductType != null ?
+        ProductType = 
         new ProductTypeModel
         {
             Id = product.ProductType.Id,
@@ -21,8 +21,8 @@ internal static class ProductSelector
                 Id = product.ProductType.ProdcutCategory.Id,
                 Name = product.ProductType.ProdcutCategory.Name
             } : null
-        } : null,
-        Store = product.Store != null ?
+        },
+        Store = 
         new StoreModel
         {
             Id = product.Store.Id,
@@ -39,6 +39,6 @@ internal static class ProductSelector
                 Id = product.Store.Organization.Id,
                 Name = product.Store.Organization.Name
             } : null
-        } : null
+        } 
     };
 }
