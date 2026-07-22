@@ -11,4 +11,8 @@
 * Добавление, изменение, удаление данных о магазинах, продуктах, и т.д.
 
 ## Как запустить:
-1. Просто скачайте релиз -> https://github.com/ABACH-HABAD/FinancialOrganizer/releases/tag/release
+1. Загрузите репозиторий
+2. Соберите приложение через команду ```dotnet run```
+3. Или открыв .sln файл через Visual Studio и нажмите F5
+4. Или просто скачайте релиз -> https://github.com/ABACH-HABAD/FinancialOrganizer/releases/tag/release
+5. База данных SQLite создастся автоматически при первом запуске
